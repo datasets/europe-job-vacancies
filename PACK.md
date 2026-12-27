@@ -11,7 +11,7 @@ factcheck: independent agent, 27 December 2026
 
 Page: https://datahub.io/core/europe-job-vacancies
 
-Hook: Germany has half as many vacancies as at the end of 2022.
+Hook: Germany has 40% fewer jobs vacant for its size than at its peak in 2023.
 
 One line: Job vacancy rates and numbers in 32 European countries, quarter by quarter.
 

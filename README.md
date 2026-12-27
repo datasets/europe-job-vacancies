@@ -2,11 +2,11 @@ Two in every 100 jobs in the EU stand vacant, down from three at the end of 2022
 
 ## What stands out
 
-- **Germany had 945,000 vacancies in the summer of 2026**, about half as many as at the end of 2022.
-- **The Netherlands has the highest rate, 4%**, followed by Malta and Austria.
+- **Germany had 945,000 vacancies in the summer of 2026**, down from 1.75 million four summers earlier.
+- **The Netherlands has the highest rate, 4%**, followed by Belgium, whose figures end in June 2026, and Malta.
 - **In Czechia the rate fell from 6.2% in 2019 to 1.9%**, the biggest drop of all.
 - **In Finland it has fallen by 60% since 2022**, to 1.2%.
-- **Spain, Slovakia, Bulgaria, Poland and Romania have fewer than one vacancy per 100 jobs.**
+- **Turkey, Slovakia, Spain, Bulgaria, Poland and Romania have fewer than one vacancy per 100 jobs.**
 
 Rates are averages of four quarters, up to September 2026.
 
