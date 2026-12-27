@@ -1,7 +1,7 @@
 {
   "name": "europe-job-vacancies",
   "title": "Job Vacancies by European Country, Quarterly",
-  "description": "Two in every 100 jobs in the EU stand vacant, down from three at the end of 2022. In Germany the share has fallen by 40%, in the Netherlands it is still the highest. Vacancy rates and numbers in 32 European countries, by quarter.",
+  "description": "Two in every 100 jobs in the EU stand vacant, down from three at the end of 2022. In Germany the share has fallen by 40%, the Netherlands now has the highest. Vacancy rates and numbers in 32 European countries, by quarter.",
   "keywords": [
     "job vacancies",
     "vacancy rate",
@@ -74,7 +74,7 @@
           {
             "name": "vacancy_rate",
             "type": "number",
-            "description": "Vacant jobs as a percent of all jobs, filled or vacant. All sectors except farming, firms of every size. Not adjusted for season."
+            "description": "Vacant jobs as a percent of all jobs, filled or vacant. All sectors except farming and households as employers, firms of every size. Not adjusted for season."
           },
           {
             "name": "vacancy_rate_4_quarter_average",
@@ -94,7 +94,7 @@
     {
       "name": "four-lines",
       "title": "Germany has 40% fewer jobs vacant for its size than at its peak in 2023",
-      "description": "Vacant jobs as a share of all jobs, filled or not, average of four quarters, since late 2010. Farming is left out.",
+      "description": "Vacant jobs as a share of all jobs, filled or not, average of four quarters, since late 2010. Farming and households that employ people are left out.",
       "resources": [
         "quarterly"
       ],
@@ -219,7 +219,7 @@
               "color": "#6b7280",
               "align": "left",
               "dx": 5,
-              "dy": 8
+              "dy": 0
             },
             "encoding": {
               "x": {
@@ -395,7 +395,7 @@
           {
             "transform": [
               {
-                "filter": "datum.country_code == 'CZ'"
+                "filter": "datum.country_code == 'FI'"
               },
               {
                 "joinaggregate": [
@@ -456,7 +456,7 @@
                 {
                   "field": "v",
                   "type": "quantitative",
-                  "title": "Czechia, % of jobs vacant",
+                  "title": "Finland, % of jobs vacant",
                   "format": ".1f"
                 }
               ]
@@ -465,7 +465,7 @@
           {
             "transform": [
               {
-                "filter": "datum.country_code == 'CZ'"
+                "filter": "datum.country_code == 'FI'"
               },
               {
                 "joinaggregate": [
@@ -484,7 +484,7 @@
                 "as": "v"
               },
               {
-                "calculate": "'Czechia ' + format(datum.v,'.1f')",
+                "calculate": "'Finland ' + format(datum.v,'.1f')",
                 "as": "lab"
               }
             ],
@@ -495,7 +495,7 @@
               "color": "#6b7280",
               "align": "left",
               "dx": 5,
-              "dy": 24
+              "dy": 0
             },
             "encoding": {
               "x": {

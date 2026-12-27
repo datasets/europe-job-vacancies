@@ -49,8 +49,12 @@ for f, keys, dcol, age, ab, rel, limit in zip(*[iter(a)] * 7):
                 if v is None: continue
                 if (group(k), c) in prev: p = prev[group(k), c]; yield k, c, abs(v - p), max(v, p) / min(v, p) if min(v, p) > 0 else 1
                 prev[group(k), c] = v
-    top = {}; own = lambda k, c: (group(k), c) if 'own=1' in ab.split(',') else c   # own=1: against the same series only
-    for k, c, s, q in steps(old): a, b = top.get(own(k, c), (0, 1)); top[own(k, c)] = max(a, s), max(b, q)
+    count = {}
+    for k, c, s, q in steps(old): count[group(k), c] = count.get((group(k), c), 0) + 1
+    own = lambda k, c: (group(k), c) if 'own=1' in ab.split(',') and count.get((group(k), c), 0) >= 8 else c   # own=1: against the same series only, once it has eight steps
+    top = {}
+    for k, c, s, q in steps(old):
+        for t in {own(k, c), c}: a, b = top.get(t, (0, 1)); top[t] = max(a, s), max(b, q)
     calm = float(dict(p.split('=') for p in ab.split(',')[1:]).get('step', 0))
     for k, c, s, q in steps(new): assert k in old or s <= calm or (s <= 2 * top[own(k, c)][0] and (q <= 1.5 * top[own(k, c)][1] or s <= .5 * top[own(k, c)][0])), (f, 'jump', k, c, new[k][c])
     def filled(t, d): return {c for r in t.values() if r[dcol] == d for c, v in r.items() if v != '' and f'blank={c}' not in ab.split(',')}

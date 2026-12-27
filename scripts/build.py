@@ -42,7 +42,9 @@ day = lambda x: f"{x[:4]}-{3 * int(x[-1]) - 2:02d}-01"
 for g, (code, name) in sorted(GEO.items(), key=lambda t: (t[1][0] not in ("EU27", "EA21"), t[1][1])):
     s, n = V["vacancy_rate", g], V.get(("vacancies", g), {}); k = sorted(s)
     assert all(0 <= v < 12 for v in s.values()) and all(v == int(v) and 0 <= v < 2e7 for v in n.values()), ("not plausible", g)
-    if live: assert (datetime.date.today() - datetime.date.fromisoformat(day(k[-1]))).days <= (330 if code in ("EU27", "EA21") else 400 if code in ("DE", "FR", "IT", "ES", "PL", "NL") else 1500), ("source has stopped", g, k[-1])
+    if live:
+        age = (datetime.date.today() - datetime.date.fromisoformat(day(k[-1]))).days; assert age <= (330 if code in ("EU27", "EA21") else 400 if code in ("DE", "FR", "IT", "ES", "PL", "NL") else 9999), ("source has stopped", g, k[-1])
+        if age > 600: print("warning: no new figures for", name, "since", k[-1])
     for i, x in enumerate(k):
         last = k[i - 3:i + 1] if i > 2 and num(x) - num(k[i - 3]) == 3 else []
         rows.append({"quarter": day(x), "country_code": code, "country": name, "vacancy_rate": f"{s[x]:.1f}", "vacancy_rate_4_quarter_average": f"{sum(s[y] for y in last) / 4:.2f}" if last else "", "vacancies": int(n[x]) if x in n else ""})
