@@ -2,7 +2,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2006-01-01,EA21,Euro area,1.1,,
 2006-04-01,EA21,Euro area,1.2,,
 2006-07-01,EA21,Euro area,1.3,,
-2006-10-01,EA21,Euro area,1.1,1.17,
+2006-10-01,EA21,Euro area,1.1,1.18,
 2007-01-01,EA21,Euro area,1.3,1.23,
 2007-04-01,EA21,Euro area,1.2,1.23,
 2007-07-01,EA21,Euro area,1.1,1.18,
@@ -20,7 +20,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2010-07-01,EA21,Euro area,1.2,1.20,
 2010-10-01,EA21,Euro area,1.4,1.25,
 2011-01-01,EA21,Euro area,1.6,1.35,
-2011-04-01,EA21,Euro area,1.5,1.42,
+2011-04-01,EA21,Euro area,1.5,1.43,
 2011-07-01,EA21,Euro area,1.5,1.50,
 2011-10-01,EA21,Euro area,1.5,1.52,
 2012-01-01,EA21,Euro area,1.6,1.52,
@@ -28,7 +28,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2012-07-01,EA21,Euro area,1.4,1.50,
 2012-10-01,EA21,Euro area,1.4,1.48,
 2013-01-01,EA21,Euro area,1.4,1.42,
-2013-04-01,EA21,Euro area,1.3,1.37,
+2013-04-01,EA21,Euro area,1.3,1.38,
 2013-07-01,EA21,Euro area,1.3,1.35,
 2013-10-01,EA21,Euro area,1.4,1.35,
 2014-01-01,EA21,Euro area,1.5,1.38,
@@ -49,21 +49,21 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2017-10-01,EA21,Euro area,2.0,1.92,
 2018-01-01,EA21,Euro area,2.1,1.98,
 2018-04-01,EA21,Euro area,2.1,2.02,
-2018-07-01,EA21,Euro area,2.1,2.07,
+2018-07-01,EA21,Euro area,2.1,2.08,
 2018-10-01,EA21,Euro area,2.3,2.15,
 2019-01-01,EA21,Euro area,2.4,2.23,
-2019-04-01,EA21,Euro area,2.3,2.28,
+2019-04-01,EA21,Euro area,2.3,2.27,
 2019-07-01,EA21,Euro area,2.2,2.30,
 2019-10-01,EA21,Euro area,2.3,2.30,
 2020-01-01,EA21,Euro area,2.1,2.23,
-2020-04-01,EA21,Euro area,1.7,2.07,
+2020-04-01,EA21,Euro area,1.7,2.08,
 2020-07-01,EA21,Euro area,1.8,1.98,
 2020-10-01,EA21,Euro area,1.9,1.88,
 2021-01-01,EA21,Euro area,2.2,1.90,
 2021-04-01,EA21,Euro area,2.4,2.08,
 2021-07-01,EA21,Euro area,2.6,2.27,
 2021-10-01,EA21,Euro area,2.9,2.52,
-2022-01-01,EA21,Euro area,3.2,2.78,
+2022-01-01,EA21,Euro area,3.2,2.77,
 2022-04-01,EA21,Euro area,3.3,3.00,
 2022-07-01,EA21,Euro area,3.1,3.12,
 2022-10-01,EA21,Euro area,3.2,3.20,
@@ -71,7 +71,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2023-04-01,EA21,Euro area,3.1,3.15,
 2023-07-01,EA21,Euro area,2.9,3.10,
 2023-10-01,EA21,Euro area,2.8,3.00,
-2024-01-01,EA21,Euro area,2.9,2.93,
+2024-01-01,EA21,Euro area,2.9,2.92,
 2024-04-01,EA21,Euro area,2.6,2.80,
 2024-07-01,EA21,Euro area,2.5,2.70,
 2024-10-01,EA21,Euro area,2.6,2.65,
@@ -87,15 +87,15 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2010-07-01,EU27,European Union,1.1,,
 2010-10-01,EU27,European Union,1.3,1.15,
 2011-01-01,EU27,European Union,1.5,1.25,
-2011-04-01,EU27,European Union,1.4,1.33,
+2011-04-01,EU27,European Union,1.4,1.32,
 2011-07-01,EU27,European Union,1.4,1.40,
 2011-10-01,EU27,European Union,1.4,1.42,
 2012-01-01,EU27,European Union,1.4,1.40,
 2012-04-01,EU27,European Union,1.4,1.40,
-2012-07-01,EU27,European Union,1.3,1.37,
+2012-07-01,EU27,European Union,1.3,1.38,
 2012-10-01,EU27,European Union,1.3,1.35,
 2013-01-01,EU27,European Union,1.3,1.32,
-2013-04-01,EU27,European Union,1.2,1.28,
+2013-04-01,EU27,European Union,1.2,1.27,
 2013-07-01,EU27,European Union,1.2,1.25,
 2013-10-01,EU27,European Union,1.3,1.25,
 2014-01-01,EU27,European Union,1.4,1.27,
@@ -106,7 +106,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2015-04-01,EU27,European Union,1.5,1.43,
 2015-07-01,EU27,European Union,1.4,1.45,
 2015-10-01,EU27,European Union,1.5,1.48,
-2016-01-01,EU27,European Union,1.7,1.53,
+2016-01-01,EU27,European Union,1.7,1.52,
 2016-04-01,EU27,European Union,1.6,1.55,
 2016-07-01,EU27,European Union,1.6,1.60,
 2016-10-01,EU27,European Union,1.7,1.65,
@@ -116,10 +116,10 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2017-10-01,EU27,European Union,2.0,1.92,
 2018-01-01,EU27,European Union,2.1,1.98,
 2018-04-01,EU27,European Union,2.1,2.02,
-2018-07-01,EU27,European Union,2.1,2.07,
+2018-07-01,EU27,European Union,2.1,2.08,
 2018-10-01,EU27,European Union,2.3,2.15,
 2019-01-01,EU27,European Union,2.4,2.23,
-2019-04-01,EU27,European Union,2.3,2.28,
+2019-04-01,EU27,European Union,2.3,2.27,
 2019-07-01,EU27,European Union,2.2,2.30,
 2019-10-01,EU27,European Union,2.2,2.27,
 2020-01-01,EU27,European Union,2.0,2.17,
@@ -131,22 +131,22 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2021-07-01,EU27,European Union,2.5,2.17,
 2021-10-01,EU27,European Union,2.7,2.40,
 2022-01-01,EU27,European Union,3.0,2.62,
-2022-04-01,EU27,European Union,3.1,2.82,
-2022-07-01,EU27,European Union,2.9,2.93,
+2022-04-01,EU27,European Union,3.1,2.83,
+2022-07-01,EU27,European Union,2.9,2.92,
 2022-10-01,EU27,European Union,2.9,2.98,
 2023-01-01,EU27,European Union,3.0,2.98,
-2023-04-01,EU27,European Union,2.9,2.93,
+2023-04-01,EU27,European Union,2.9,2.92,
 2023-07-01,EU27,European Union,2.7,2.88,
 2023-10-01,EU27,European Union,2.6,2.80,
-2024-01-01,EU27,European Union,2.7,2.72,
+2024-01-01,EU27,European Union,2.7,2.73,
 2024-04-01,EU27,European Union,2.5,2.62,
-2024-07-01,EU27,European Union,2.3,2.53,
+2024-07-01,EU27,European Union,2.3,2.52,
 2024-10-01,EU27,European Union,2.4,2.48,
 2025-01-01,EU27,European Union,2.2,2.35,
 2025-04-01,EU27,European Union,2.1,2.25,
 2025-07-01,EU27,European Union,2.0,2.17,
 2025-10-01,EU27,European Union,2.1,2.10,
-2026-01-01,EU27,European Union,2.1,2.07,
+2026-01-01,EU27,European Union,2.1,2.08,
 2026-04-01,EU27,European Union,2.0,2.05,
 2026-07-01,EU27,European Union,1.9,2.02,
 2009-01-01,AT,Austria,1.6,,
@@ -154,23 +154,23 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2009-07-01,AT,Austria,1.5,,
 2009-10-01,AT,Austria,1.3,1.45,
 2010-01-01,AT,Austria,1.6,1.45,57983
-2010-04-01,AT,Austria,1.7,1.53,63005
+2010-04-01,AT,Austria,1.7,1.52,63005
 2010-07-01,AT,Austria,2.1,1.68,76321
 2010-10-01,AT,Austria,2.2,1.90,78916
 2011-01-01,AT,Austria,2.3,2.08,83315
-2011-04-01,AT,Austria,2.1,2.18,75720
+2011-04-01,AT,Austria,2.1,2.17,75720
 2011-07-01,AT,Austria,1.9,2.12,70828
-2011-10-01,AT,Austria,1.8,2.03,65174
+2011-10-01,AT,Austria,1.8,2.02,65174
 2012-01-01,AT,Austria,2.0,1.95,72574
 2012-04-01,AT,Austria,2.0,1.93,75350
-2012-07-01,AT,Austria,1.9,1.92,73143
+2012-07-01,AT,Austria,1.9,1.93,73143
 2012-10-01,AT,Austria,1.5,1.85,56941
-2013-01-01,AT,Austria,1.9,1.83,69058
+2013-01-01,AT,Austria,1.9,1.82,69058
 2013-04-01,AT,Austria,1.8,1.77,66735
 2013-07-01,AT,Austria,1.6,1.70,60936
 2013-10-01,AT,Austria,1.7,1.75,63071
 2014-01-01,AT,Austria,1.9,1.75,69445
-2014-04-01,AT,Austria,1.7,1.72,65548
+2014-04-01,AT,Austria,1.7,1.73,65548
 2014-07-01,AT,Austria,1.9,1.80,70989
 2014-10-01,AT,Austria,1.7,1.80,65150
 2015-01-01,AT,Austria,1.9,1.80,72433
@@ -178,10 +178,10 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2015-07-01,AT,Austria,2.0,1.88,78732
 2015-10-01,AT,Austria,1.8,1.90,69790
 2016-01-01,AT,Austria,2.1,1.95,81221
-2016-04-01,AT,Austria,2.2,2.03,85475
+2016-04-01,AT,Austria,2.2,2.02,85475
 2016-07-01,AT,Austria,2.1,2.05,81038
 2016-10-01,AT,Austria,2.0,2.10,76866
-2017-01-01,AT,Austria,2.4,2.18,94930
+2017-01-01,AT,Austria,2.4,2.17,94930
 2017-04-01,AT,Austria,2.8,2.33,112553
 2017-07-01,AT,Austria,2.8,2.50,113145
 2017-10-01,AT,Austria,2.7,2.67,106342
@@ -190,13 +190,13 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2018-07-01,AT,Austria,3.3,3.05,138276
 2018-10-01,AT,Austria,3.5,3.25,143376
 2019-01-01,AT,Austria,3.5,3.33,144339
-2019-04-01,AT,Austria,3.4,3.43,141765
+2019-04-01,AT,Austria,3.4,3.42,141765
 2019-07-01,AT,Austria,3.4,3.45,142115
 2019-10-01,AT,Austria,3.2,3.38,134850
 2020-01-01,AT,Austria,3.2,3.30,130059
 2020-04-01,AT,Austria,2.4,3.05,93566
 2020-07-01,AT,Austria,2.7,2.88,109126
-2020-10-01,AT,Austria,2.8,2.78,113686
+2020-10-01,AT,Austria,2.8,2.77,113686
 2021-01-01,AT,Austria,3.1,2.75,123621
 2021-04-01,AT,Austria,3.6,3.05,149966
 2021-07-01,AT,Austria,4.2,3.42,179514
@@ -206,7 +206,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2022-07-01,AT,Austria,5.5,5.15,240867
 2022-10-01,AT,Austria,5.1,5.30,222856
 2023-01-01,AT,Austria,5.2,5.28,228316
-2023-04-01,AT,Austria,4.9,5.18,214045
+2023-04-01,AT,Austria,4.9,5.17,214045
 2023-07-01,AT,Austria,4.6,4.95,202339
 2023-10-01,AT,Austria,4.1,4.70,181041
 2024-01-01,AT,Austria,4.5,4.53,196440
@@ -241,13 +241,13 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2014-07-01,BE,Belgium,2.4,2.35,89840
 2014-10-01,BE,Belgium,1.9,2.23,70256
 2015-01-01,BE,Belgium,2.1,2.20,77955
-2015-04-01,BE,Belgium,2.7,2.28,100198
+2015-04-01,BE,Belgium,2.7,2.27,100198
 2015-07-01,BE,Belgium,2.7,2.35,98758
 2015-10-01,BE,Belgium,2.2,2.43,82239
 2016-01-01,BE,Belgium,2.6,2.55,97773
 2016-04-01,BE,Belgium,2.8,2.58,110032
 2016-07-01,BE,Belgium,2.9,2.62,114161
-2016-10-01,BE,Belgium,2.8,2.78,111225
+2016-10-01,BE,Belgium,2.8,2.77,111225
 2017-01-01,BE,Belgium,3.2,2.92,124470
 2017-04-01,BE,Belgium,3.3,3.05,129549
 2017-07-01,BE,Belgium,3.6,3.23,142531
@@ -262,10 +262,10 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2019-10-01,BE,Belgium,3.4,3.45,139415
 2020-01-01,BE,Belgium,3.2,3.35,129169
 2020-04-01,BE,Belgium,3.0,3.25,120949
-2020-07-01,BE,Belgium,3.3,3.22,131380
+2020-07-01,BE,Belgium,3.3,3.23,131380
 2020-10-01,BE,Belgium,2.9,3.10,115557
 2021-01-01,BE,Belgium,3.5,3.17,141562
-2021-04-01,BE,Belgium,4.2,3.47,172436
+2021-04-01,BE,Belgium,4.2,3.48,172436
 2021-07-01,BE,Belgium,4.7,3.83,196227
 2021-10-01,BE,Belgium,4.7,4.28,196140
 2022-01-01,BE,Belgium,4.8,4.60,205867
@@ -273,7 +273,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2022-07-01,BE,Belgium,4.9,4.85,210781
 2022-10-01,BE,Belgium,4.5,4.80,189275
 2023-01-01,BE,Belgium,4.7,4.78,196921
-2023-04-01,BE,Belgium,4.6,4.68,194961
+2023-04-01,BE,Belgium,4.6,4.67,194961
 2023-07-01,BE,Belgium,4.7,4.62,198725
 2023-10-01,BE,Belgium,4.4,4.60,184432
 2024-01-01,BE,Belgium,4.4,4.53,185273
@@ -283,7 +283,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2025-01-01,BE,Belgium,4.1,4.20,170382
 2025-04-01,BE,Belgium,3.9,4.08,163562
 2025-07-01,BE,Belgium,3.8,3.97,159613
-2025-10-01,BE,Belgium,3.5,3.83,145896
+2025-10-01,BE,Belgium,3.5,3.82,145896
 2026-01-01,BE,Belgium,3.4,3.65,140462
 2026-04-01,BE,Belgium,3.3,3.50,133881
 2005-01-01,BG,Bulgaria,1.1,,24028
@@ -293,7 +293,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2006-01-01,BG,Bulgaria,0.9,0.90,20959
 2006-04-01,BG,Bulgaria,0.8,0.88,19070
 2006-07-01,BG,Bulgaria,0.8,0.85,19841
-2006-10-01,BG,Bulgaria,0.8,0.82,19186
+2006-10-01,BG,Bulgaria,0.8,0.83,19186
 2007-01-01,BG,Bulgaria,1.1,0.88,24772
 2007-04-01,BG,Bulgaria,1.0,0.93,24617
 2007-07-01,BG,Bulgaria,1.0,0.98,23921
@@ -305,11 +305,11 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2009-01-01,BG,Bulgaria,0.8,0.88,18402
 2009-04-01,BG,Bulgaria,0.7,0.80,17408
 2009-07-01,BG,Bulgaria,0.7,0.75,17076
-2009-10-01,BG,Bulgaria,0.7,0.73,16332
+2009-10-01,BG,Bulgaria,0.7,0.72,16332
 2010-01-01,BG,Bulgaria,0.8,0.72,17000
-2010-04-01,BG,Bulgaria,0.7,0.73,16496
-2010-07-01,BG,Bulgaria,0.7,0.73,16029
-2010-10-01,BG,Bulgaria,0.7,0.73,16629
+2010-04-01,BG,Bulgaria,0.7,0.72,16496
+2010-07-01,BG,Bulgaria,0.7,0.72,16029
+2010-10-01,BG,Bulgaria,0.7,0.72,16629
 2011-01-01,BG,Bulgaria,0.7,0.70,16184
 2011-04-01,BG,Bulgaria,0.7,0.70,16912
 2011-07-01,BG,Bulgaria,0.7,0.70,15914
@@ -318,16 +318,16 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2012-04-01,BG,Bulgaria,0.7,0.75,16424
 2012-07-01,BG,Bulgaria,0.7,0.75,16186
 2012-10-01,BG,Bulgaria,0.6,0.72,13467
-2013-01-01,BG,Bulgaria,0.7,0.68,16255
+2013-01-01,BG,Bulgaria,0.7,0.67,16255
 2013-04-01,BG,Bulgaria,0.6,0.65,14581
 2013-07-01,BG,Bulgaria,0.6,0.62,13970
 2013-10-01,BG,Bulgaria,0.7,0.65,14053
 2014-01-01,BG,Bulgaria,0.8,0.68,18065
 2014-04-01,BG,Bulgaria,0.7,0.70,15546
-2014-07-01,BG,Bulgaria,0.7,0.73,14630
-2014-10-01,BG,Bulgaria,0.7,0.73,15124
+2014-07-01,BG,Bulgaria,0.7,0.72,14630
+2014-10-01,BG,Bulgaria,0.7,0.72,15124
 2015-01-01,BG,Bulgaria,0.9,0.75,18701
-2015-04-01,BG,Bulgaria,0.8,0.77,19207
+2015-04-01,BG,Bulgaria,0.8,0.78,19207
 2015-07-01,BG,Bulgaria,0.8,0.80,16828
 2015-10-01,BG,Bulgaria,0.7,0.80,15972
 2016-01-01,BG,Bulgaria,1.0,0.82,22263
@@ -335,50 +335,50 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2016-07-01,BG,Bulgaria,0.8,0.82,18200
 2016-10-01,BG,Bulgaria,0.8,0.85,18273
 2017-01-01,BG,Bulgaria,0.9,0.83,21395
-2017-04-01,BG,Bulgaria,0.8,0.82,18927
-2017-07-01,BG,Bulgaria,0.8,0.82,18889
-2017-10-01,BG,Bulgaria,0.8,0.82,18341
+2017-04-01,BG,Bulgaria,0.8,0.83,18927
+2017-07-01,BG,Bulgaria,0.8,0.83,18889
+2017-10-01,BG,Bulgaria,0.8,0.83,18341
 2018-01-01,BG,Bulgaria,1.0,0.85,23003
 2018-04-01,BG,Bulgaria,0.9,0.88,20504
 2018-07-01,BG,Bulgaria,0.9,0.90,19805
-2018-10-01,BG,Bulgaria,0.9,0.92,20159
+2018-10-01,BG,Bulgaria,0.9,0.93,20159
 2019-01-01,BG,Bulgaria,1.0,0.93,22638
-2019-04-01,BG,Bulgaria,0.9,0.92,19998
+2019-04-01,BG,Bulgaria,0.9,0.93,19998
 2019-07-01,BG,Bulgaria,0.8,0.90,19185
 2019-10-01,BG,Bulgaria,0.8,0.88,18778
 2020-01-01,BG,Bulgaria,0.7,0.80,14984
-2020-04-01,BG,Bulgaria,0.8,0.77,18491
-2020-07-01,BG,Bulgaria,0.8,0.77,18418
+2020-04-01,BG,Bulgaria,0.8,0.78,18491
+2020-07-01,BG,Bulgaria,0.8,0.78,18418
 2020-10-01,BG,Bulgaria,0.7,0.75,14945
-2021-01-01,BG,Bulgaria,0.8,0.77,18393
-2021-04-01,BG,Bulgaria,0.8,0.77,18938
-2021-07-01,BG,Bulgaria,0.8,0.77,18417
+2021-01-01,BG,Bulgaria,0.8,0.78,18393
+2021-04-01,BG,Bulgaria,0.8,0.78,18938
+2021-07-01,BG,Bulgaria,0.8,0.78,18417
 2021-10-01,BG,Bulgaria,0.7,0.78,16768
 2022-01-01,BG,Bulgaria,0.9,0.80,19963
 2022-04-01,BG,Bulgaria,0.9,0.82,20824
 2022-07-01,BG,Bulgaria,0.8,0.82,18503
 2022-10-01,BG,Bulgaria,0.8,0.85,17111
-2023-01-01,BG,Bulgaria,0.8,0.82,19226
+2023-01-01,BG,Bulgaria,0.8,0.83,19226
 2023-04-01,BG,Bulgaria,0.8,0.80,17536
 2023-07-01,BG,Bulgaria,0.8,0.80,18257
 2023-10-01,BG,Bulgaria,0.7,0.78,15921
-2024-01-01,BG,Bulgaria,0.8,0.77,17460
-2024-04-01,BG,Bulgaria,0.8,0.77,18195
-2024-07-01,BG,Bulgaria,0.8,0.77,17177
+2024-01-01,BG,Bulgaria,0.8,0.78,17460
+2024-04-01,BG,Bulgaria,0.8,0.78,18195
+2024-07-01,BG,Bulgaria,0.8,0.78,17177
 2024-10-01,BG,Bulgaria,0.7,0.78,16273
 2025-01-01,BG,Bulgaria,0.9,0.80,21335
 2025-04-01,BG,Bulgaria,0.9,0.82,20440
 2025-07-01,BG,Bulgaria,0.8,0.82,19184
 2025-10-01,BG,Bulgaria,0.8,0.85,17309
 2026-01-01,BG,Bulgaria,0.9,0.85,20514
-2026-04-01,BG,Bulgaria,0.8,0.82,18179
+2026-04-01,BG,Bulgaria,0.8,0.83,18179
 2026-07-01,BG,Bulgaria,0.7,0.80,16589
 2012-01-01,HR,Croatia,1.7,,19639
 2012-04-01,HR,Croatia,1.2,,13650
 2012-07-01,HR,Croatia,0.5,,6427
 2012-10-01,HR,Croatia,0.5,0.97,6006
 2013-01-01,HR,Croatia,1.2,0.85,14460
-2013-04-01,HR,Croatia,1.1,0.83,12759
+2013-04-01,HR,Croatia,1.1,0.82,12759
 2013-07-01,HR,Croatia,0.5,0.82,6389
 2013-10-01,HR,Croatia,0.5,0.82,5673
 2014-01-01,HR,Croatia,1.1,0.80,12582
@@ -390,12 +390,12 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2015-07-01,HR,Croatia,0.9,1.12,10325
 2015-10-01,HR,Croatia,0.7,1.15,8117
 2016-01-01,HR,Croatia,1.8,1.25,21337
-2016-04-01,HR,Croatia,1.9,1.33,21865
+2016-04-01,HR,Croatia,1.9,1.32,21865
 2016-07-01,HR,Croatia,1.4,1.45,16813
 2016-10-01,HR,Croatia,1.4,1.62,15905
 2017-01-01,HR,Croatia,2.1,1.70,25011
 2017-04-01,HR,Croatia,1.8,1.68,21462
-2017-07-01,HR,Croatia,1.4,1.67,17065
+2017-07-01,HR,Croatia,1.4,1.68,17065
 2017-10-01,HR,Croatia,1.5,1.70,17996
 2018-01-01,HR,Croatia,2.1,1.70,24762
 2018-04-01,HR,Croatia,1.9,1.73,22531
@@ -412,17 +412,17 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2021-01-01,HR,Croatia,1.5,1.12,18010
 2021-04-01,HR,Croatia,1.7,1.35,20400
 2021-07-01,HR,Croatia,1.6,1.45,20314
-2021-10-01,HR,Croatia,1.5,1.58,18135
+2021-10-01,HR,Croatia,1.5,1.57,18135
 2022-01-01,HR,Croatia,2.1,1.73,25621
 2022-04-01,HR,Croatia,1.7,1.73,20788
 2022-07-01,HR,Croatia,1.5,1.70,19869
-2022-10-01,HR,Croatia,1.4,1.67,17850
+2022-10-01,HR,Croatia,1.4,1.68,17850
 2023-01-01,HR,Croatia,2.0,1.65,25754
 2023-04-01,HR,Croatia,1.6,1.62,21017
 2023-07-01,HR,Croatia,1.6,1.65,20766
 2023-10-01,HR,Croatia,1.3,1.62,17549
 2024-01-01,HR,Croatia,1.9,1.60,24919
-2024-04-01,HR,Croatia,1.7,1.63,22546
+2024-04-01,HR,Croatia,1.7,1.62,22546
 2024-07-01,HR,Croatia,1.5,1.60,20459
 2024-10-01,HR,Croatia,1.4,1.62,18472
 2025-01-01,HR,Croatia,1.6,1.55,22176
@@ -441,7 +441,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2006-07-01,CY,Cyprus,1.1,1.48,
 2006-10-01,CY,Cyprus,1.1,1.45,
 2007-01-01,CY,Cyprus,3.9,2.12,
-2007-04-01,CY,Cyprus,4.8,2.72,
+2007-04-01,CY,Cyprus,4.8,2.73,
 2007-07-01,CY,Cyprus,4.5,3.58,
 2007-10-01,CY,Cyprus,5.4,4.65,
 2008-01-01,CY,Cyprus,4.3,4.75,
@@ -454,7 +454,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2009-10-01,CY,Cyprus,1.8,2.45,5192
 2010-01-01,CY,Cyprus,1.7,2.25,4986
 2010-04-01,CY,Cyprus,1.9,2.05,5953
-2010-07-01,CY,Cyprus,1.7,1.78,5239
+2010-07-01,CY,Cyprus,1.7,1.77,5239
 2010-10-01,CY,Cyprus,1.1,1.60,3188
 2011-01-01,CY,Cyprus,1.6,1.57,4603
 2011-04-01,CY,Cyprus,1.5,1.48,4353
@@ -469,7 +469,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2013-07-01,CY,Cyprus,0.4,0.45,1018
 2013-10-01,CY,Cyprus,0.2,0.40,487
 2014-01-01,CY,Cyprus,1.1,0.62,3192
-2014-04-01,CY,Cyprus,1.2,0.73,3787
+2014-04-01,CY,Cyprus,1.2,0.72,3787
 2014-07-01,CY,Cyprus,0.4,0.72,1155
 2014-10-01,CY,Cyprus,0.3,0.75,1065
 2015-01-01,CY,Cyprus,1.1,0.75,3313
@@ -487,7 +487,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2018-01-01,CY,Cyprus,1.2,1.10,3762
 2018-04-01,CY,Cyprus,1.4,1.25,5148
 2018-07-01,CY,Cyprus,2.1,1.43,7667
-2018-10-01,CY,Cyprus,1.0,1.42,3389
+2018-10-01,CY,Cyprus,1.0,1.43,3389
 2019-01-01,CY,Cyprus,2.0,1.62,6762
 2019-04-01,CY,Cyprus,1.7,1.70,6141
 2019-07-01,CY,Cyprus,2.0,1.68,7130
@@ -524,30 +524,30 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2008-07-01,CZ,Czechia,3.4,,143416
 2008-10-01,CZ,Czechia,2.7,3.20,113204
 2009-01-01,CZ,Czechia,1.6,2.77,67052
-2009-04-01,CZ,Czechia,1.2,2.22,47257
-2009-07-01,CZ,Czechia,1.0,1.63,39574
+2009-04-01,CZ,Czechia,1.2,2.23,47257
+2009-07-01,CZ,Czechia,1.0,1.62,39574
 2009-10-01,CZ,Czechia,0.8,1.15,32695
 2010-01-01,CZ,Czechia,0.8,0.95,32293
 2010-04-01,CZ,Czechia,0.8,0.85,32422
 2010-07-01,CZ,Czechia,0.9,0.83,34031
-2010-10-01,CZ,Czechia,0.8,0.82,32367
-2011-01-01,CZ,Czechia,0.8,0.82,31927
+2010-10-01,CZ,Czechia,0.8,0.83,32367
+2011-01-01,CZ,Czechia,0.8,0.83,31927
 2011-04-01,CZ,Czechia,0.9,0.85,36308
 2011-07-01,CZ,Czechia,1.0,0.88,38626
 2011-10-01,CZ,Czechia,0.9,0.90,37096
-2012-01-01,CZ,Czechia,0.9,0.92,35233
+2012-01-01,CZ,Czechia,0.9,0.93,35233
 2012-04-01,CZ,Czechia,1.0,0.95,40913
 2012-07-01,CZ,Czechia,1.0,0.95,41338
 2012-10-01,CZ,Czechia,1.0,0.97,38033
 2013-01-01,CZ,Czechia,0.9,0.97,33947
 2013-04-01,CZ,Czechia,0.9,0.95,35233
 2013-07-01,CZ,Czechia,1.0,0.95,38353
-2013-10-01,CZ,Czechia,0.9,0.92,36411
+2013-10-01,CZ,Czechia,0.9,0.93,36411
 2014-01-01,CZ,Czechia,1.0,0.95,40442
 2014-04-01,CZ,Czechia,1.2,1.02,49029
 2014-07-01,CZ,Czechia,1.4,1.12,56563
 2014-10-01,CZ,Czechia,1.6,1.30,63822
-2015-01-01,CZ,Czechia,1.7,1.47,69991
+2015-01-01,CZ,Czechia,1.7,1.48,69991
 2015-04-01,CZ,Czechia,2.3,1.75,97663
 2015-07-01,CZ,Czechia,2.3,1.97,98710
 2015-10-01,CZ,Czechia,2.4,2.17,103249
@@ -560,7 +560,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2017-07-01,CZ,Czechia,4.1,3.45,185811
 2017-10-01,CZ,Czechia,4.4,3.80,201325
 2018-01-01,CZ,Czechia,4.8,4.22,219495
-2018-04-01,CZ,Czechia,5.4,4.68,249712
+2018-04-01,CZ,Czechia,5.4,4.67,249712
 2018-07-01,CZ,Czechia,5.9,5.12,270588
 2018-10-01,CZ,Czechia,6.0,5.53,277441
 2019-01-01,CZ,Czechia,6.4,5.93,295904
@@ -581,13 +581,13 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2022-10-01,CZ,Czechia,4.2,4.72,187893
 2023-01-01,CZ,Czechia,3.9,4.38,172422
 2023-04-01,CZ,Czechia,3.8,4.10,166160
-2023-07-01,CZ,Czechia,3.6,3.87,158174
+2023-07-01,CZ,Czechia,3.6,3.88,158174
 2023-10-01,CZ,Czechia,3.4,3.67,151363
-2024-01-01,CZ,Czechia,3.3,3.53,149590
+2024-01-01,CZ,Czechia,3.3,3.52,149590
 2024-04-01,CZ,Czechia,3.3,3.40,149324
-2024-07-01,CZ,Czechia,3.3,3.33,148258
+2024-07-01,CZ,Czechia,3.3,3.32,148258
 2024-10-01,CZ,Czechia,3.2,3.27,143547
-2025-01-01,CZ,Czechia,1.9,2.93,83227
+2025-01-01,CZ,Czechia,1.9,2.92,83227
 2025-04-01,CZ,Czechia,2.0,2.60,87931
 2025-07-01,CZ,Czechia,2.0,2.27,88678
 2025-10-01,CZ,Czechia,1.9,1.95,85820
@@ -611,10 +611,10 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2007-10-01,EE,Estonia,3.0,3.27,
 2008-01-01,EE,Estonia,2.8,3.17,16573
 2008-04-01,EE,Estonia,2.6,3.00,15340
-2008-07-01,EE,Estonia,2.7,2.78,15695
+2008-07-01,EE,Estonia,2.7,2.77,15695
 2008-10-01,EE,Estonia,1.8,2.48,10021
-2009-01-01,EE,Estonia,1.0,2.03,5594
-2009-04-01,EE,Estonia,0.8,1.57,4007
+2009-01-01,EE,Estonia,1.0,2.02,5594
+2009-04-01,EE,Estonia,0.8,1.58,4007
 2009-07-01,EE,Estonia,1.0,1.15,4779
 2009-10-01,EE,Estonia,0.8,0.90,3649
 2010-01-01,EE,Estonia,0.9,0.88,4574
@@ -664,15 +664,15 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2021-01-01,EE,Estonia,1.5,1.45,9367
 2021-04-01,EE,Estonia,1.7,1.55,10495
 2021-07-01,EE,Estonia,1.9,1.65,11456
-2021-10-01,EE,Estonia,1.8,1.72,11036
+2021-10-01,EE,Estonia,1.8,1.73,11036
 2022-01-01,EE,Estonia,2.1,1.88,13055
 2022-04-01,EE,Estonia,2.1,1.98,13266
 2022-07-01,EE,Estonia,2.1,2.02,13132
-2022-10-01,EE,Estonia,1.8,2.03,11293
+2022-10-01,EE,Estonia,1.8,2.02,11293
 2023-01-01,EE,Estonia,1.9,1.98,11448
 2023-04-01,EE,Estonia,1.8,1.90,11061
 2023-07-01,EE,Estonia,2.0,1.88,12029
-2023-10-01,EE,Estonia,1.6,1.83,9190
+2023-10-01,EE,Estonia,1.6,1.82,9190
 2024-01-01,EE,Estonia,1.6,1.75,9586
 2024-04-01,EE,Estonia,1.7,1.73,9886
 2024-07-01,EE,Estonia,1.7,1.65,9887
@@ -699,24 +699,24 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2006-01-01,FI,Finland,3.1,2.05,
 2006-04-01,FI,Finland,2.6,2.17,
 2006-07-01,FI,Finland,1.9,2.23,
-2006-10-01,FI,Finland,1.7,2.32,
+2006-10-01,FI,Finland,1.7,2.33,
 2007-01-01,FI,Finland,3.0,2.30,
 2007-04-01,FI,Finland,2.7,2.33,
 2007-07-01,FI,Finland,2.3,2.42,
 2007-10-01,FI,Finland,1.8,2.45,
 2008-01-01,FI,Finland,3.5,2.58,
 2008-04-01,FI,Finland,2.6,2.55,
-2008-07-01,FI,Finland,1.8,2.43,
+2008-07-01,FI,Finland,1.8,2.42,
 2008-10-01,FI,Finland,1.2,2.27,
 2009-01-01,FI,Finland,2.0,1.90,44503
 2009-04-01,FI,Finland,1.7,1.68,37582
-2009-07-01,FI,Finland,1.4,1.58,30802
+2009-07-01,FI,Finland,1.4,1.57,30802
 2009-10-01,FI,Finland,1.1,1.55,21835
 2010-01-01,FI,Finland,2.2,1.60,48247
 2010-04-01,FI,Finland,2.1,1.70,47770
 2010-07-01,FI,Finland,1.7,1.78,36521
 2010-10-01,FI,Finland,1.4,1.85,31412
-2011-01-01,FI,Finland,2.7,1.97,57723
+2011-01-01,FI,Finland,2.7,1.98,57723
 2011-04-01,FI,Finland,2.3,2.02,49083
 2011-07-01,FI,Finland,1.8,2.05,39676
 2011-10-01,FI,Finland,1.6,2.10,32996
@@ -728,30 +728,30 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2013-04-01,FI,Finland,1.4,1.65,32053
 2013-07-01,FI,Finland,1.1,1.50,22909
 2013-10-01,FI,Finland,0.7,1.30,16306
-2014-01-01,FI,Finland,2.1,1.33,45747
+2014-01-01,FI,Finland,2.1,1.32,45747
 2014-04-01,FI,Finland,1.3,1.30,27713
 2014-07-01,FI,Finland,1.0,1.27,20470
-2014-10-01,FI,Finland,0.9,1.33,19259
+2014-10-01,FI,Finland,0.9,1.32,19259
 2015-01-01,FI,Finland,2.0,1.30,43769
 2015-04-01,FI,Finland,1.3,1.30,28168
 2015-07-01,FI,Finland,1.0,1.30,21042
 2015-10-01,FI,Finland,1.1,1.35,21700
-2016-01-01,FI,Finland,2.3,1.42,47578
+2016-01-01,FI,Finland,2.3,1.43,47578
 2016-04-01,FI,Finland,1.5,1.48,30613
-2016-07-01,FI,Finland,1.4,1.58,30469
+2016-07-01,FI,Finland,1.4,1.57,30469
 2016-10-01,FI,Finland,1.3,1.62,26427
 2017-01-01,FI,Finland,2.7,1.73,57566
 2017-04-01,FI,Finland,1.6,1.75,35844
-2017-07-01,FI,Finland,1.5,1.77,34007
+2017-07-01,FI,Finland,1.5,1.78,34007
 2017-10-01,FI,Finland,1.8,1.90,37081
 2018-01-01,FI,Finland,2.7,1.90,59767
 2018-04-01,FI,Finland,2.1,2.02,48943
-2018-07-01,FI,Finland,2.1,2.17,45879
+2018-07-01,FI,Finland,2.1,2.18,45879
 2018-10-01,FI,Finland,1.8,2.18,40188
 2019-01-01,FI,Finland,2.8,2.20,61363
 2019-04-01,FI,Finland,2.1,2.20,49497
-2019-07-01,FI,Finland,2.2,2.22,47972
-2019-10-01,FI,Finland,1.6,2.18,37096
+2019-07-01,FI,Finland,2.2,2.23,47972
+2019-10-01,FI,Finland,1.6,2.17,37096
 2020-01-01,FI,Finland,2.8,2.17,62068
 2020-04-01,FI,Finland,1.5,2.02,35321
 2020-07-01,FI,Finland,2.0,1.98,42863
@@ -769,10 +769,10 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2023-07-01,FI,Finland,1.8,2.33,41689
 2023-10-01,FI,Finland,1.8,2.27,41744
 2024-01-01,FI,Finland,2.5,2.08,59458
-2024-04-01,FI,Finland,1.8,1.97,45229
+2024-04-01,FI,Finland,1.8,1.98,45229
 2024-07-01,FI,Finland,1.4,1.88,33688
 2024-10-01,FI,Finland,1.4,1.77,32976
-2025-01-01,FI,Finland,2.1,1.67,54236
+2025-01-01,FI,Finland,2.1,1.68,54236
 2025-04-01,FI,Finland,1.1,1.50,28557
 2025-07-01,FI,Finland,1.0,1.40,26739
 2025-10-01,FI,Finland,0.9,1.28,22365
@@ -806,11 +806,11 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2017-04-01,FR,France,1.8,1.60,323680
 2017-07-01,FR,France,1.7,1.70,301727
 2017-10-01,FR,France,1.9,1.77,333993
-2018-01-01,FR,France,1.9,1.83,329942
+2018-01-01,FR,France,1.9,1.82,329942
 2018-04-01,FR,France,1.8,1.82,319292
 2018-07-01,FR,France,1.7,1.82,307301
 2018-10-01,FR,France,2.1,1.88,383826
-2019-01-01,FR,France,2.1,1.92,389033
+2019-01-01,FR,France,2.1,1.93,389033
 2019-04-01,FR,France,2.1,2.00,393341
 2019-07-01,FR,France,1.9,2.05,356817
 2019-10-01,FR,France,2.4,2.12,441179
@@ -846,23 +846,23 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2006-10-01,DE,Germany,0.9,1.10,444051
 2007-01-01,DE,Germany,1.1,1.12,571108
 2007-04-01,DE,Germany,1.1,1.12,572825
-2007-07-01,DE,Germany,1.0,1.02,527457
+2007-07-01,DE,Germany,1.0,1.03,527457
 2007-10-01,DE,Germany,1.6,1.20,609735
 2008-01-01,DE,Germany,1.5,1.30,817827
 2008-04-01,DE,Germany,0.9,1.25,663960
-2008-07-01,DE,Germany,1.1,1.27,445452
+2008-07-01,DE,Germany,1.1,1.28,445452
 2008-10-01,DE,Germany,1.5,1.25,590998
 2009-01-01,DE,Germany,1.5,1.25,596984
 2009-04-01,DE,Germany,1.3,1.35,529802
 2009-07-01,DE,Germany,1.2,1.38,586109
 2009-10-01,DE,Germany,1.9,1.48,642035
 2010-01-01,DE,Germany,1.4,1.45,627588
-2010-04-01,DE,Germany,1.4,1.48,578207
+2010-04-01,DE,Germany,1.4,1.47,578207
 2010-07-01,DE,Germany,1.5,1.55,620124
 2010-10-01,DE,Germany,2.1,1.60,798679
 2011-01-01,DE,Germany,2.5,1.88,912576
 2011-04-01,DE,Germany,2.1,2.05,792832
-2011-07-01,DE,Germany,2.2,2.22,779831
+2011-07-01,DE,Germany,2.2,2.23,779831
 2011-10-01,DE,Germany,2.4,2.30,914024
 2012-01-01,DE,Germany,2.3,2.25,762869
 2012-04-01,DE,Germany,2.3,2.30,827939
@@ -884,7 +884,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2016-04-01,DE,Germany,2.4,2.40,972710
 2016-07-01,DE,Germany,2.3,2.42,925679
 2016-10-01,DE,Germany,2.6,2.42,1043852
-2017-01-01,DE,Germany,2.6,2.47,1052367
+2017-01-01,DE,Germany,2.6,2.48,1052367
 2017-04-01,DE,Germany,2.7,2.55,1092009
 2017-07-01,DE,Germany,2.7,2.65,1094328
 2017-10-01,DE,Germany,2.9,2.73,1172591
@@ -895,15 +895,15 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2019-01-01,DE,Germany,3.3,3.15,1343054
 2019-04-01,DE,Germany,3.3,3.25,1362708
 2019-07-01,DE,Germany,3.2,3.30,1336953
-2019-10-01,DE,Germany,3.3,3.28,1409135
-2020-01-01,DE,Germany,2.9,3.18,1210251
+2019-10-01,DE,Germany,3.3,3.27,1409135
+2020-01-01,DE,Germany,2.9,3.17,1210251
 2020-04-01,DE,Germany,2.0,2.85,832388
 2020-07-01,DE,Germany,2.4,2.65,956435
-2020-10-01,DE,Germany,2.8,2.53,1168149
+2020-10-01,DE,Germany,2.8,2.52,1168149
 2021-01-01,DE,Germany,2.9,2.52,1164709
 2021-04-01,DE,Germany,2.8,2.72,1140091
 2021-07-01,DE,Germany,3.3,2.95,1360533
-2021-10-01,DE,Germany,3.9,3.23,1672196
+2021-10-01,DE,Germany,3.9,3.22,1672196
 2022-01-01,DE,Germany,4.1,3.52,1708277
 2022-04-01,DE,Germany,4.4,3.92,1815787
 2022-07-01,DE,Germany,4.2,4.15,1747383
@@ -928,17 +928,17 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2009-07-01,GR,Greece,1.5,,35501
 2009-10-01,GR,Greece,1.2,1.73,27169
 2010-01-01,GR,Greece,1.9,1.65,43242
-2010-04-01,GR,Greece,1.1,1.42,24700
+2010-04-01,GR,Greece,1.1,1.43,24700
 2010-07-01,GR,Greece,0.9,1.27,20638
 2010-10-01,GR,Greece,0.6,1.12,12561
 2011-01-01,GR,Greece,1.7,1.07,36935
-2011-04-01,GR,Greece,0.9,1.03,18159
+2011-04-01,GR,Greece,0.9,1.02,18159
 2011-07-01,GR,Greece,0.7,0.97,15043
 2011-10-01,GR,Greece,0.5,0.95,9775
 2012-01-01,GR,Greece,1.1,0.80,21753
 2012-04-01,GR,Greece,0.9,0.80,17124
 2012-07-01,GR,Greece,0.3,0.70,5325
-2012-10-01,GR,Greece,0.4,0.67,7520
+2012-10-01,GR,Greece,0.4,0.68,7520
 2013-04-01,GR,Greece,0.7,,12747
 2013-07-01,GR,Greece,0.8,,14852
 2013-10-01,GR,Greece,0.7,,13007
@@ -954,10 +954,10 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2016-04-01,GR,Greece,0.8,0.62,15178
 2016-07-01,GR,Greece,0.8,0.65,15689
 2016-10-01,GR,Greece,0.3,0.68,6315
-2017-01-01,GR,Greece,1.0,0.73,18666
+2017-01-01,GR,Greece,1.0,0.72,18666
 2017-04-01,GR,Greece,0.7,0.70,14630
 2017-07-01,GR,Greece,0.5,0.62,11188
-2017-10-01,GR,Greece,0.1,0.58,2825
+2017-10-01,GR,Greece,0.1,0.57,2825
 2018-01-01,GR,Greece,0.7,0.50,14351
 2018-04-01,GR,Greece,0.7,0.50,14466
 2018-07-01,GR,Greece,0.6,0.53,13584
@@ -971,23 +971,23 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2020-07-01,GR,Greece,0.5,0.42,9685
 2020-10-01,GR,Greece,0.3,0.38,7382
 2021-01-01,GR,Greece,0.3,0.35,6685
-2021-04-01,GR,Greece,0.6,0.43,12181
+2021-04-01,GR,Greece,0.6,0.42,12181
 2021-07-01,GR,Greece,0.7,0.47,15125
 2021-10-01,GR,Greece,0.7,0.57,14713
 2022-01-01,GR,Greece,0.8,0.70,16603
 2022-04-01,GR,Greece,1.2,0.85,27246
 2022-07-01,GR,Greece,1.1,0.95,24324
 2022-10-01,GR,Greece,0.9,1.00,20927
-2023-01-01,GR,Greece,1.5,1.17,32850
-2023-04-01,GR,Greece,1.6,1.27,37107
+2023-01-01,GR,Greece,1.5,1.18,32850
+2023-04-01,GR,Greece,1.6,1.28,37107
 2023-07-01,GR,Greece,1.6,1.40,36801
 2023-10-01,GR,Greece,1.8,1.62,41120
 2024-01-01,GR,Greece,3.1,2.02,70826
 2024-04-01,GR,Greece,2.5,2.25,58941
 2024-07-01,GR,Greece,2.1,2.38,48813
-2024-10-01,GR,Greece,1.2,2.22,28365
+2024-10-01,GR,Greece,1.2,2.23,28365
 2025-01-01,GR,Greece,2.2,2.00,52070
-2025-04-01,GR,Greece,1.6,1.77,38834
+2025-04-01,GR,Greece,1.6,1.78,38834
 2025-07-01,GR,Greece,1.8,1.70,45687
 2025-10-01,GR,Greece,1.3,1.73,31059
 2026-01-01,GR,Greece,2.1,1.70,52231
@@ -1006,7 +1006,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2008-07-01,HU,Hungary,1.2,1.32,32749
 2008-10-01,HU,Hungary,1.0,1.27,24896
 2009-01-01,HU,Hungary,1.0,1.15,25336
-2009-04-01,HU,Hungary,0.9,1.03,22252
+2009-04-01,HU,Hungary,0.9,1.02,22252
 2009-07-01,HU,Hungary,0.8,0.93,20957
 2009-10-01,HU,Hungary,0.9,0.90,22908
 2010-01-01,HU,Hungary,1.2,0.95,29404
@@ -1035,10 +1035,10 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2015-10-01,HU,Hungary,1.6,1.58,44602
 2016-01-01,HU,Hungary,1.8,1.65,51933
 2016-04-01,HU,Hungary,1.9,1.73,54622
-2016-07-01,HU,Hungary,2.0,1.83,57371
+2016-07-01,HU,Hungary,2.0,1.82,57371
 2016-10-01,HU,Hungary,1.9,1.90,54954
 2017-01-01,HU,Hungary,2.0,1.95,59189
-2017-04-01,HU,Hungary,2.2,2.03,65025
+2017-04-01,HU,Hungary,2.2,2.02,65025
 2017-07-01,HU,Hungary,2.4,2.12,73098
 2017-10-01,HU,Hungary,2.4,2.25,72614
 2018-01-01,HU,Hungary,2.5,2.38,78568
@@ -1071,15 +1071,15 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2024-10-01,HU,Hungary,2.0,2.15,64535
 2025-01-01,HU,Hungary,2.1,2.12,68459
 2025-04-01,HU,Hungary,2.1,2.10,68020
-2025-07-01,HU,Hungary,2.1,2.07,66161
+2025-07-01,HU,Hungary,2.1,2.08,66161
 2025-10-01,HU,Hungary,2.0,2.08,63236
 2026-01-01,HU,Hungary,2.1,2.08,65493
-2026-04-01,HU,Hungary,2.1,2.07,67434
-2026-07-01,HU,Hungary,2.1,2.07,67723
+2026-04-01,HU,Hungary,2.1,2.08,67434
+2026-07-01,HU,Hungary,2.1,2.08,67723
 2019-01-01,IS,Iceland,1.7,,3510
 2019-04-01,IS,Iceland,2.8,,6020
 2019-07-01,IS,Iceland,2.0,,4440
-2019-10-01,IS,Iceland,1.2,1.93,2550
+2019-10-01,IS,Iceland,1.2,1.92,2550
 2020-01-01,IS,Iceland,1.4,1.85,2820
 2020-04-01,IS,Iceland,1.2,1.45,2470
 2020-07-01,IS,Iceland,1.4,1.30,2910
@@ -1125,15 +1125,15 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2012-01-01,IE,Ireland,0.6,0.55,9100
 2012-04-01,IE,Ireland,0.5,0.53,8000
 2012-07-01,IE,Ireland,0.6,0.55,8800
-2012-10-01,IE,Ireland,0.6,0.58,9600
-2013-01-01,IE,Ireland,0.6,0.58,9500
+2012-10-01,IE,Ireland,0.6,0.57,9600
+2013-01-01,IE,Ireland,0.6,0.57,9500
 2013-04-01,IE,Ireland,0.7,0.62,10500
 2013-07-01,IE,Ireland,0.7,0.65,11500
 2013-10-01,IE,Ireland,0.7,0.67,10600
 2014-01-01,IE,Ireland,0.7,0.70,11400
 2014-04-01,IE,Ireland,0.7,0.70,11100
 2014-07-01,IE,Ireland,0.8,0.72,12500
-2014-10-01,IE,Ireland,0.7,0.73,11100
+2014-10-01,IE,Ireland,0.7,0.72,11100
 2015-01-01,IE,Ireland,1.0,0.80,16000
 2015-04-01,IE,Ireland,0.9,0.85,15000
 2015-07-01,IE,Ireland,1.0,0.90,16800
@@ -1144,25 +1144,25 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2016-10-01,IE,Ireland,0.9,0.95,16400
 2017-01-01,IE,Ireland,1.0,0.95,17400
 2017-04-01,IE,Ireland,1.1,1.00,19500
-2017-07-01,IE,Ireland,1.1,1.02,18900
+2017-07-01,IE,Ireland,1.1,1.03,18900
 2017-10-01,IE,Ireland,1.0,1.05,17700
 2018-01-01,IE,Ireland,1.0,1.05,17800
 2018-04-01,IE,Ireland,1.2,1.07,21900
 2018-07-01,IE,Ireland,1.0,1.05,19300
-2018-10-01,IE,Ireland,0.9,1.03,17400
+2018-10-01,IE,Ireland,0.9,1.02,17400
 2019-01-01,IE,Ireland,1.2,1.07,22500
 2019-04-01,IE,Ireland,1.1,1.05,21600
-2019-07-01,IE,Ireland,0.9,1.03,18000
+2019-07-01,IE,Ireland,0.9,1.02,18000
 2019-10-01,IE,Ireland,0.9,1.02,18200
 2020-01-01,IE,Ireland,0.8,0.93,14800
 2020-04-01,IE,Ireland,0.7,0.82,13800
 2020-07-01,IE,Ireland,0.8,0.80,16200
 2020-10-01,IE,Ireland,0.9,0.80,17000
 2021-01-01,IE,Ireland,1.0,0.85,18000
-2021-04-01,IE,Ireland,1.2,0.98,24100
+2021-04-01,IE,Ireland,1.2,0.97,24100
 2021-07-01,IE,Ireland,1.5,1.15,31600
 2021-10-01,IE,Ireland,1.4,1.27,29900
-2022-01-01,IE,Ireland,1.6,1.42,33900
+2022-01-01,IE,Ireland,1.6,1.43,33900
 2022-04-01,IE,Ireland,1.6,1.52,35300
 2022-07-01,IE,Ireland,1.6,1.55,34600
 2022-10-01,IE,Ireland,1.3,1.53,28500
@@ -1171,14 +1171,14 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2023-07-01,IE,Ireland,1.2,1.32,27300
 2023-10-01,IE,Ireland,1.2,1.30,26100
 2024-01-01,IE,Ireland,1.2,1.23,27200
-2024-04-01,IE,Ireland,1.3,1.22,29500
+2024-04-01,IE,Ireland,1.3,1.23,29500
 2024-07-01,IE,Ireland,1.2,1.23,28800
 2024-10-01,IE,Ireland,1.2,1.23,26900
 2025-01-01,IE,Ireland,1.3,1.25,31000
 2025-04-01,IE,Ireland,1.3,1.25,31500
 2025-07-01,IE,Ireland,1.4,1.30,31800
 2025-10-01,IE,Ireland,1.2,1.30,28300
-2026-01-01,IE,Ireland,1.2,1.28,28200
+2026-01-01,IE,Ireland,1.2,1.27,28200
 2026-04-01,IE,Ireland,1.3,1.27,30700
 2026-07-01,IE,Ireland,1.2,1.23,29900
 2016-01-01,IT,Italy,1.1,,
@@ -1190,8 +1190,8 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2017-07-01,IT,Italy,1.2,1.12,
 2017-10-01,IT,Italy,1.0,1.20,
 2018-01-01,IT,Italy,1.6,1.23,
-2018-04-01,IT,Italy,1.3,1.28,
-2018-07-01,IT,Italy,1.2,1.28,
+2018-04-01,IT,Italy,1.3,1.27,
+2018-07-01,IT,Italy,1.2,1.27,
 2018-10-01,IT,Italy,1.1,1.30,
 2019-01-01,IT,Italy,1.7,1.32,
 2019-04-01,IT,Italy,1.4,1.35,
@@ -1201,9 +1201,9 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2020-04-01,IT,Italy,1.0,1.02,
 2020-07-01,IT,Italy,0.9,0.95,
 2020-10-01,IT,Italy,0.8,0.88,
-2021-01-01,IT,Italy,1.6,1.08,
-2021-04-01,IT,Italy,2.0,1.33,
-2021-07-01,IT,Italy,1.9,1.58,
+2021-01-01,IT,Italy,1.6,1.07,
+2021-04-01,IT,Italy,2.0,1.32,
+2021-07-01,IT,Italy,1.9,1.57,
 2021-10-01,IT,Italy,1.6,1.77,
 2022-01-01,IT,Italy,2.5,2.00,
 2022-04-01,IT,Italy,2.3,2.08,
@@ -1216,42 +1216,42 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2024-01-01,IT,Italy,2.5,2.23,
 2024-04-01,IT,Italy,2.2,2.17,
 2024-07-01,IT,Italy,1.9,2.12,
-2024-10-01,IT,Italy,1.7,2.07,
+2024-10-01,IT,Italy,1.7,2.08,
 2025-01-01,IT,Italy,2.3,2.02,
 2025-04-01,IT,Italy,1.8,1.92,
 2025-07-01,IT,Italy,1.7,1.88,
 2025-10-01,IT,Italy,1.6,1.85,
 2026-01-01,IT,Italy,1.9,1.75,
-2026-04-01,IT,Italy,1.5,1.67,
+2026-04-01,IT,Italy,1.5,1.68,
 2026-07-01,IT,Italy,1.4,1.60,
 2005-01-01,LV,Latvia,1.2,,10901
 2005-04-01,LV,Latvia,1.3,,11777
 2005-07-01,LV,Latvia,1.4,,12514
 2005-10-01,LV,Latvia,1.4,1.32,12948
-2006-01-01,LV,Latvia,1.8,1.47,16944
+2006-01-01,LV,Latvia,1.8,1.48,16944
 2006-04-01,LV,Latvia,1.9,1.62,18007
 2006-07-01,LV,Latvia,2.1,1.80,20541
 2006-10-01,LV,Latvia,2.1,1.98,20233
 2007-01-01,LV,Latvia,2.1,2.05,21499
 2007-04-01,LV,Latvia,2.0,2.08,21144
 2007-07-01,LV,Latvia,2.0,2.05,20437
-2007-10-01,LV,Latvia,1.6,1.92,16589
+2007-10-01,LV,Latvia,1.6,1.93,16589
 2008-01-01,LV,Latvia,2.0,1.90,20674
 2008-04-01,LV,Latvia,1.8,1.85,18093
 2008-07-01,LV,Latvia,1.3,1.68,13542
 2008-10-01,LV,Latvia,1.2,1.57,11346
 2009-01-01,LV,Latvia,1.0,1.32,9174
 2009-04-01,LV,Latvia,0.9,1.10,7710
-2009-07-01,LV,Latvia,0.8,0.98,6555
+2009-07-01,LV,Latvia,0.8,0.97,6555
 2009-10-01,LV,Latvia,0.8,0.88,5717
-2010-01-01,LV,Latvia,0.8,0.82,5923
+2010-01-01,LV,Latvia,0.8,0.83,5923
 2010-04-01,LV,Latvia,0.8,0.80,6378
 2010-07-01,LV,Latvia,0.9,0.83,7266
 2010-10-01,LV,Latvia,0.9,0.85,7193
 2011-01-01,LV,Latvia,1.4,1.00,10498
 2011-04-01,LV,Latvia,1.3,1.12,10264
 2011-07-01,LV,Latvia,1.2,1.20,9803
-2011-10-01,LV,Latvia,1.2,1.28,9252
+2011-10-01,LV,Latvia,1.2,1.27,9252
 2012-01-01,LV,Latvia,1.4,1.27,11744
 2012-04-01,LV,Latvia,1.4,1.30,11423
 2012-07-01,LV,Latvia,1.3,1.32,10954
@@ -1259,30 +1259,30 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2013-01-01,LV,Latvia,1.8,1.45,14864
 2013-04-01,LV,Latvia,1.6,1.50,13797
 2013-07-01,LV,Latvia,1.5,1.55,12989
-2013-10-01,LV,Latvia,1.4,1.58,11869
+2013-10-01,LV,Latvia,1.4,1.57,11869
 2014-01-01,LV,Latvia,1.7,1.55,14190
 2014-04-01,LV,Latvia,1.5,1.52,13051
-2014-07-01,LV,Latvia,1.3,1.47,11265
+2014-07-01,LV,Latvia,1.3,1.48,11265
 2014-10-01,LV,Latvia,1.2,1.43,10147
 2015-01-01,LV,Latvia,1.6,1.40,13470
-2015-04-01,LV,Latvia,1.6,1.42,14012
+2015-04-01,LV,Latvia,1.6,1.43,14012
 2015-07-01,LV,Latvia,1.4,1.45,12295
 2015-10-01,LV,Latvia,1.4,1.50,11971
 2016-01-01,LV,Latvia,1.6,1.50,13584
-2016-04-01,LV,Latvia,1.7,1.53,15036
-2016-07-01,LV,Latvia,1.6,1.58,13857
+2016-04-01,LV,Latvia,1.7,1.52,15036
+2016-07-01,LV,Latvia,1.6,1.57,13857
 2016-10-01,LV,Latvia,1.6,1.62,14142
 2017-01-01,LV,Latvia,1.8,1.68,15926
 2017-04-01,LV,Latvia,1.8,1.70,16399
 2017-07-01,LV,Latvia,1.9,1.77,17366
 2017-10-01,LV,Latvia,1.9,1.85,17272
 2018-01-01,LV,Latvia,2.4,2.00,21865
-2018-04-01,LV,Latvia,2.7,2.22,24239
+2018-04-01,LV,Latvia,2.7,2.23,24239
 2018-07-01,LV,Latvia,2.5,2.38,22355
-2018-10-01,LV,Latvia,2.3,2.47,21046
+2018-10-01,LV,Latvia,2.3,2.48,21046
 2019-01-01,LV,Latvia,3.1,2.65,28079
-2019-04-01,LV,Latvia,3.2,2.78,29682
-2019-07-01,LV,Latvia,3.1,2.93,28443
+2019-04-01,LV,Latvia,3.2,2.77,29682
+2019-07-01,LV,Latvia,3.1,2.92,28443
 2019-10-01,LV,Latvia,3.0,3.10,27316
 2020-01-01,LV,Latvia,2.1,2.85,18537
 2020-04-01,LV,Latvia,2.4,2.65,20714
@@ -1291,7 +1291,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2021-01-01,LV,Latvia,2.4,2.25,21476
 2021-04-01,LV,Latvia,2.8,2.35,25444
 2021-07-01,LV,Latvia,2.7,2.45,23374
-2021-10-01,LV,Latvia,3.0,2.72,26647
+2021-10-01,LV,Latvia,3.0,2.73,26647
 2022-01-01,LV,Latvia,3.2,2.92,27876
 2022-04-01,LV,Latvia,2.9,2.95,26044
 2022-07-01,LV,Latvia,2.9,3.00,25842
@@ -1323,7 +1323,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2006-04-01,LT,Lithuania,1.4,1.05,17069
 2006-07-01,LT,Lithuania,1.9,1.38,23596
 2006-10-01,LT,Lithuania,1.7,1.55,21473
-2007-01-01,LT,Lithuania,1.9,1.73,24292
+2007-01-01,LT,Lithuania,1.9,1.72,24292
 2007-04-01,LT,Lithuania,1.9,1.85,24177
 2007-07-01,LT,Lithuania,2.2,1.93,28782
 2007-10-01,LT,Lithuania,2.2,2.05,28094
@@ -1340,7 +1340,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2010-07-01,LT,Lithuania,0.8,0.60,8208
 2010-10-01,LT,Lithuania,0.6,0.65,6110
 2011-01-01,LT,Lithuania,0.9,0.72,9945
-2011-04-01,LT,Lithuania,0.8,0.77,9459
+2011-04-01,LT,Lithuania,0.8,0.78,9459
 2011-07-01,LT,Lithuania,1.1,0.85,12293
 2011-10-01,LT,Lithuania,0.6,0.85,7087
 2012-01-01,LT,Lithuania,0.9,0.85,9669
@@ -1350,19 +1350,19 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2013-01-01,LT,Lithuania,0.8,0.88,8680
 2013-04-01,LT,Lithuania,0.8,0.88,8781
 2013-07-01,LT,Lithuania,1.2,0.88,14520
-2013-10-01,LT,Lithuania,0.9,0.92,10260
+2013-10-01,LT,Lithuania,0.9,0.93,10260
 2014-01-01,LT,Lithuania,1.0,0.97,12101
 2014-04-01,LT,Lithuania,0.9,1.00,11391
 2014-07-01,LT,Lithuania,1.0,0.95,11579
 2014-10-01,LT,Lithuania,0.9,0.95,10786
-2015-01-01,LT,Lithuania,1.1,0.97,12889
-2015-04-01,LT,Lithuania,1.1,1.02,13346
+2015-01-01,LT,Lithuania,1.1,0.98,12889
+2015-04-01,LT,Lithuania,1.1,1.03,13346
 2015-07-01,LT,Lithuania,1.1,1.05,14110
 2015-10-01,LT,Lithuania,1.0,1.08,11936
 2016-01-01,LT,Lithuania,1.3,1.12,15961
 2016-04-01,LT,Lithuania,1.3,1.18,16503
-2016-07-01,LT,Lithuania,1.3,1.22,16592
-2016-10-01,LT,Lithuania,1.2,1.28,14740
+2016-07-01,LT,Lithuania,1.3,1.23,16592
+2016-10-01,LT,Lithuania,1.2,1.27,14740
 2017-01-01,LT,Lithuania,1.6,1.35,20293
 2017-04-01,LT,Lithuania,1.5,1.40,19433
 2017-07-01,LT,Lithuania,1.6,1.48,20084
@@ -1370,22 +1370,22 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2018-01-01,LT,Lithuania,1.6,1.55,19776
 2018-04-01,LT,Lithuania,1.5,1.55,18961
 2018-07-01,LT,Lithuania,1.5,1.52,18535
-2018-10-01,LT,Lithuania,1.3,1.47,15898
+2018-10-01,LT,Lithuania,1.3,1.48,15898
 2019-01-01,LT,Lithuania,1.5,1.45,18855
-2019-04-01,LT,Lithuania,1.4,1.42,18375
+2019-04-01,LT,Lithuania,1.4,1.43,18375
 2019-07-01,LT,Lithuania,1.4,1.40,18091
 2019-10-01,LT,Lithuania,1.3,1.40,17155
 2020-01-01,LT,Lithuania,1.1,1.30,14816
-2020-04-01,LT,Lithuania,1.3,1.28,17057
+2020-04-01,LT,Lithuania,1.3,1.27,17057
 2020-07-01,LT,Lithuania,1.4,1.27,18178
 2020-10-01,LT,Lithuania,1.2,1.25,15531
 2021-01-01,LT,Lithuania,1.6,1.38,20825
 2021-04-01,LT,Lithuania,1.9,1.52,24597
-2021-07-01,LT,Lithuania,2.0,1.67,26505
+2021-07-01,LT,Lithuania,2.0,1.68,26505
 2021-10-01,LT,Lithuania,1.8,1.82,24218
 2022-01-01,LT,Lithuania,2.0,1.93,26749
 2022-04-01,LT,Lithuania,2.0,1.95,26593
-2022-07-01,LT,Lithuania,1.9,1.92,26051
+2022-07-01,LT,Lithuania,1.9,1.93,26051
 2022-10-01,LT,Lithuania,1.7,1.90,22622
 2023-01-01,LT,Lithuania,1.9,1.88,26425
 2023-04-01,LT,Lithuania,2.0,1.88,27932
@@ -1415,7 +1415,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2003-07-01,LU,Luxembourg,0.3,0.28,861
 2003-10-01,LU,Luxembourg,0.3,0.30,760
 2004-01-01,LU,Luxembourg,0.3,0.30,813
-2004-04-01,LU,Luxembourg,0.4,0.32,1077
+2004-04-01,LU,Luxembourg,0.4,0.33,1077
 2004-07-01,LU,Luxembourg,0.4,0.35,1174
 2004-10-01,LU,Luxembourg,0.3,0.35,927
 2005-01-01,LU,Luxembourg,0.4,0.38,1036
@@ -1425,12 +1425,12 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2006-01-01,LU,Luxembourg,0.5,0.45,1417
 2006-04-01,LU,Luxembourg,0.6,0.47,1792
 2006-07-01,LU,Luxembourg,0.6,0.53,1814
-2006-10-01,LU,Luxembourg,0.6,0.58,1752
+2006-10-01,LU,Luxembourg,0.6,0.57,1752
 2007-01-01,LU,Luxembourg,0.8,0.65,2520
 2007-04-01,LU,Luxembourg,0.9,0.72,2882
 2007-07-01,LU,Luxembourg,0.7,0.75,2325
 2007-10-01,LU,Luxembourg,0.6,0.75,2072
-2008-01-01,LU,Luxembourg,0.7,0.73,2224
+2008-01-01,LU,Luxembourg,0.7,0.72,2224
 2008-04-01,LU,Luxembourg,0.7,0.67,2274
 2008-07-01,LU,Luxembourg,0.6,0.65,2096
 2008-10-01,LU,Luxembourg,0.5,0.62,1597
@@ -1447,10 +1447,10 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2011-07-01,LU,Luxembourg,0.8,0.82,2685
 2011-10-01,LU,Luxembourg,0.7,0.82,2285
 2012-01-01,LU,Luxembourg,0.8,0.82,2843
-2012-04-01,LU,Luxembourg,0.8,0.77,2904
-2012-07-01,LU,Luxembourg,0.8,0.77,2758
+2012-04-01,LU,Luxembourg,0.8,0.78,2904
+2012-07-01,LU,Luxembourg,0.8,0.78,2758
 2012-10-01,LU,Luxembourg,0.6,0.75,2276
-2013-01-01,LU,Luxembourg,0.7,0.73,2396
+2013-01-01,LU,Luxembourg,0.7,0.72,2396
 2013-04-01,LU,Luxembourg,0.7,0.70,2564
 2013-07-01,LU,Luxembourg,0.7,0.67,2631
 2013-10-01,LU,Luxembourg,0.7,0.70,2590
@@ -1479,7 +1479,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2019-07-01,LU,Luxembourg,1.7,1.70,7460
 2019-10-01,LU,Luxembourg,1.5,1.65,6872
 2020-01-01,LU,Luxembourg,1.7,1.65,7836
-2020-04-01,LU,Luxembourg,1.4,1.58,6038
+2020-04-01,LU,Luxembourg,1.4,1.57,6038
 2020-07-01,LU,Luxembourg,1.5,1.52,6690
 2020-10-01,LU,Luxembourg,1.5,1.52,6574
 2021-01-01,LU,Luxembourg,1.6,1.50,7231
@@ -1513,7 +1513,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2017-04-01,MT,Malta,2.1,,3982
 2017-07-01,MT,Malta,1.9,,3555
 2017-10-01,MT,Malta,1.4,1.90,2612
-2018-01-01,MT,Malta,2.3,1.93,4635
+2018-01-01,MT,Malta,2.3,1.92,4635
 2018-04-01,MT,Malta,2.4,2.00,4880
 2018-07-01,MT,Malta,2.4,2.12,4836
 2018-10-01,MT,Malta,2.5,2.40,5258
@@ -1522,11 +1522,11 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2019-07-01,MT,Malta,2.2,2.42,4854
 2019-10-01,MT,Malta,2.1,2.33,4640
 2020-01-01,MT,Malta,1.4,2.10,3165
-2020-04-01,MT,Malta,1.4,1.78,3268
+2020-04-01,MT,Malta,1.4,1.77,3268
 2020-07-01,MT,Malta,1.8,1.68,4122
 2020-10-01,MT,Malta,1.7,1.57,3745
-2021-01-01,MT,Malta,1.4,1.58,3403
-2021-04-01,MT,Malta,2.4,1.83,5732
+2021-01-01,MT,Malta,1.4,1.57,3403
+2021-04-01,MT,Malta,2.4,1.82,5732
 2021-07-01,MT,Malta,2.6,2.02,6300
 2021-10-01,MT,Malta,2.2,2.15,5415
 2022-01-01,MT,Malta,2.5,2.42,6311
@@ -1536,7 +1536,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2023-01-01,MT,Malta,2.6,2.62,7113
 2023-04-01,MT,Malta,2.7,2.62,7523
 2023-07-01,MT,Malta,3.0,2.67,8400
-2023-10-01,MT,Malta,2.8,2.78,7955
+2023-10-01,MT,Malta,2.8,2.77,7955
 2024-01-01,MT,Malta,3.2,2.92,9147
 2024-04-01,MT,Malta,3.0,3.00,8664
 2024-07-01,MT,Malta,3.1,3.02,9167
@@ -1547,13 +1547,13 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2025-10-01,MT,Malta,3.4,3.27,10018
 2026-01-01,MT,Malta,3.3,3.35,10022
 2026-04-01,MT,Malta,3.1,3.30,9619
-2026-07-01,MT,Malta,3.5,3.32,10913
+2026-07-01,MT,Malta,3.5,3.33,10913
 2001-01-01,NL,Netherlands,2.8,,213700
 2001-04-01,NL,Netherlands,2.8,,217000
 2001-07-01,NL,Netherlands,2.2,,170200
 2001-10-01,NL,Netherlands,2.1,2.48,163400
 2002-01-01,NL,Netherlands,2.3,2.35,175600
-2002-04-01,NL,Netherlands,2.1,2.18,160100
+2002-04-01,NL,Netherlands,2.1,2.17,160100
 2002-07-01,NL,Netherlands,1.5,2.00,115300
 2002-10-01,NL,Netherlands,1.6,1.88,120500
 2003-01-01,NL,Netherlands,1.6,1.70,122000
@@ -1583,20 +1583,20 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2009-01-01,NL,Netherlands,1.9,2.55,154200
 2009-04-01,NL,Netherlands,1.7,2.20,136600
 2009-07-01,NL,Netherlands,1.6,1.88,122900
-2009-10-01,NL,Netherlands,1.5,1.67,118300
+2009-10-01,NL,Netherlands,1.5,1.68,118300
 2010-01-01,NL,Netherlands,1.5,1.57,115100
 2010-04-01,NL,Netherlands,1.6,1.55,123600
 2010-07-01,NL,Netherlands,1.6,1.55,122300
 2010-10-01,NL,Netherlands,1.6,1.58,123400
-2011-01-01,NL,Netherlands,1.7,1.63,134100
+2011-01-01,NL,Netherlands,1.7,1.62,134100
 2011-04-01,NL,Netherlands,1.8,1.68,142100
-2011-07-01,NL,Netherlands,1.6,1.67,129300
+2011-07-01,NL,Netherlands,1.6,1.68,129300
 2011-10-01,NL,Netherlands,1.5,1.65,115700
 2012-01-01,NL,Netherlands,1.5,1.60,116900
 2012-04-01,NL,Netherlands,1.4,1.50,114600
 2012-07-01,NL,Netherlands,1.3,1.43,104800
 2012-10-01,NL,Netherlands,1.2,1.35,94600
-2013-01-01,NL,Netherlands,1.2,1.28,95900
+2013-01-01,NL,Netherlands,1.2,1.27,95900
 2013-04-01,NL,Netherlands,1.2,1.23,95300
 2013-07-01,NL,Netherlands,1.2,1.20,92800
 2013-10-01,NL,Netherlands,1.2,1.20,90100
@@ -1620,10 +1620,10 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2018-04-01,NL,Netherlands,3.0,2.75,258151
 2018-07-01,NL,Netherlands,3.0,2.88,255843
 2018-10-01,NL,Netherlands,2.9,2.95,252782
-2019-01-01,NL,Netherlands,3.2,3.03,276107
+2019-01-01,NL,Netherlands,3.2,3.02,276107
 2019-04-01,NL,Netherlands,3.3,3.10,290900
 2019-07-01,NL,Netherlands,3.2,3.15,281100
-2019-10-01,NL,Netherlands,3.2,3.22,278900
+2019-10-01,NL,Netherlands,3.2,3.23,278900
 2020-01-01,NL,Netherlands,2.5,3.05,219400
 2020-04-01,NL,Netherlands,2.4,2.83,198100
 2020-07-01,NL,Netherlands,2.5,2.65,213200
@@ -1649,7 +1649,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2025-07-01,NL,Netherlands,4.1,4.15,381099
 2025-10-01,NL,Netherlands,3.9,4.10,365600
 2026-01-01,NL,Netherlands,4.0,4.05,376700
-2026-04-01,NL,Netherlands,4.1,4.03,387200
+2026-04-01,NL,Netherlands,4.1,4.02,387200
 2026-07-01,NL,Netherlands,4.0,4.00,373600
 2012-01-01,MK,North Macedonia,1.7,,6858
 2012-04-01,MK,North Macedonia,1.4,,5667
@@ -1660,7 +1660,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2013-07-01,MK,North Macedonia,1.1,1.12,4604
 2013-10-01,MK,North Macedonia,1.3,1.15,5790
 2014-01-01,MK,North Macedonia,1.5,1.25,6503
-2014-04-01,MK,North Macedonia,1.4,1.33,6016
+2014-04-01,MK,North Macedonia,1.4,1.32,6016
 2014-07-01,MK,North Macedonia,1.6,1.45,6973
 2014-10-01,MK,North Macedonia,1.4,1.48,6104
 2015-01-01,MK,North Macedonia,1.5,1.48,6749
@@ -1674,14 +1674,14 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2017-01-01,MK,North Macedonia,1.6,1.40,7871
 2017-04-01,MK,North Macedonia,1.5,1.43,7580
 2017-07-01,MK,North Macedonia,1.5,1.48,7586
-2017-10-01,MK,North Macedonia,1.3,1.47,6534
+2017-10-01,MK,North Macedonia,1.3,1.48,6534
 2018-01-01,MK,North Macedonia,1.7,1.50,8331
 2018-04-01,MK,North Macedonia,1.4,1.48,7199
-2018-07-01,MK,North Macedonia,1.7,1.53,8459
+2018-07-01,MK,North Macedonia,1.7,1.52,8459
 2018-10-01,MK,North Macedonia,1.6,1.60,8156
 2019-01-01,MK,North Macedonia,1.8,1.62,9100
 2019-04-01,MK,North Macedonia,1.4,1.62,7430
-2019-07-01,MK,North Macedonia,1.5,1.58,7791
+2019-07-01,MK,North Macedonia,1.5,1.57,7791
 2019-10-01,MK,North Macedonia,1.8,1.62,9053
 2020-01-01,MK,North Macedonia,1.8,1.62,9075
 2020-04-01,MK,North Macedonia,1.4,1.62,6866
@@ -1691,9 +1691,9 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2021-04-01,MK,North Macedonia,1.8,1.68,8977
 2021-07-01,MK,North Macedonia,1.7,1.68,8595
 2021-10-01,MK,North Macedonia,1.6,1.68,7979
-2022-01-01,MK,North Macedonia,1.8,1.72,8729
-2022-04-01,MK,North Macedonia,1.6,1.67,7873
-2022-07-01,MK,North Macedonia,2.1,1.77,10217
+2022-01-01,MK,North Macedonia,1.8,1.73,8729
+2022-04-01,MK,North Macedonia,1.6,1.68,7873
+2022-07-01,MK,North Macedonia,2.1,1.78,10217
 2022-10-01,MK,North Macedonia,1.9,1.85,9699
 2023-01-01,MK,North Macedonia,1.9,1.88,9467
 2023-04-01,MK,North Macedonia,1.6,1.88,8059
@@ -1707,7 +1707,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2025-04-01,MK,North Macedonia,2.1,2.00,10323
 2025-07-01,MK,North Macedonia,2.0,2.00,10033
 2025-10-01,MK,North Macedonia,2.1,2.05,10615
-2026-01-01,MK,North Macedonia,2.1,2.07,10247
+2026-01-01,MK,North Macedonia,2.1,2.08,10247
 2026-04-01,MK,North Macedonia,2.2,2.10,10697
 2026-07-01,MK,North Macedonia,2.1,2.12,10356
 2010-01-01,NO,Norway,2.5,,60293
@@ -1723,9 +1723,9 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2012-07-01,NO,Norway,2.4,2.65,60659
 2012-10-01,NO,Norway,2.3,2.60,57624
 2013-01-01,NO,Norway,2.7,2.58,67821
-2013-04-01,NO,Norway,2.9,2.57,73621
+2013-04-01,NO,Norway,2.9,2.58,73621
 2013-07-01,NO,Norway,2.3,2.55,58787
-2013-10-01,NO,Norway,2.0,2.47,50675
+2013-10-01,NO,Norway,2.0,2.48,50675
 2014-01-01,NO,Norway,2.4,2.40,61542
 2014-04-01,NO,Norway,2.5,2.30,64430
 2014-07-01,NO,Norway,2.1,2.25,53750
@@ -1736,10 +1736,10 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2015-10-01,NO,Norway,1.7,2.02,45338
 2016-01-01,NO,Norway,2.1,1.98,55432
 2016-04-01,NO,Norway,2.0,1.90,56079
-2016-07-01,NO,Norway,1.9,1.92,52226
+2016-07-01,NO,Norway,1.9,1.93,52226
 2016-10-01,NO,Norway,1.8,1.95,48445
 2017-01-01,NO,Norway,2.1,1.95,57865
-2017-04-01,NO,Norway,2.3,2.03,65067
+2017-04-01,NO,Norway,2.3,2.02,65067
 2017-07-01,NO,Norway,2.0,2.05,56251
 2017-10-01,NO,Norway,2.0,2.10,57750
 2018-01-01,NO,Norway,2.4,2.17,67777
@@ -1757,13 +1757,13 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2021-01-01,NO,Norway,2.6,2.25,74072
 2021-04-01,NO,Norway,3.5,2.58,100323
 2021-07-01,NO,Norway,3.0,2.80,88455
-2021-10-01,NO,Norway,2.8,2.97,85771
+2021-10-01,NO,Norway,2.8,2.98,85771
 2022-01-01,NO,Norway,3.5,3.20,103699
-2022-04-01,NO,Norway,3.8,3.28,117298
+2022-04-01,NO,Norway,3.8,3.27,117298
 2022-07-01,NO,Norway,3.1,3.30,95073
 2022-10-01,NO,Norway,3.4,3.45,107634
 2023-01-01,NO,Norway,4.3,3.65,134609
-2023-04-01,NO,Norway,4.1,3.73,126851
+2023-04-01,NO,Norway,4.1,3.72,126851
 2023-07-01,NO,Norway,3.5,3.82,108772
 2023-10-01,NO,Norway,3.1,3.75,96088
 2024-01-01,NO,Norway,3.9,3.65,122238
@@ -1774,9 +1774,9 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2025-04-01,NO,Norway,3.0,2.98,94122
 2025-07-01,NO,Norway,2.6,2.88,82125
 2025-10-01,NO,Norway,2.3,2.83,73605
-2026-01-01,NO,Norway,3.4,2.82,108238
+2026-01-01,NO,Norway,3.4,2.83,108238
 2026-04-01,NO,Norway,3.0,2.83,96776
-2026-07-01,NO,Norway,2.6,2.82,82284
+2026-07-01,NO,Norway,2.6,2.83,82284
 2007-01-01,PL,Poland,2.1,,
 2007-04-01,PL,Poland,2.1,,
 2007-07-01,PL,Poland,2.0,,
@@ -1785,8 +1785,8 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2008-04-01,PL,Poland,1.7,1.85,
 2008-07-01,PL,Poland,1.4,1.70,
 2008-10-01,PL,Poland,0.9,1.50,
-2009-01-01,PL,Poland,0.7,1.17,
-2009-04-01,PL,Poland,0.7,0.93,
+2009-01-01,PL,Poland,0.7,1.18,
+2009-04-01,PL,Poland,0.7,0.92,
 2009-07-01,PL,Poland,0.6,0.72,
 2009-10-01,PL,Poland,0.5,0.62,
 2010-01-01,PL,Poland,0.7,0.62,78877
@@ -1811,7 +1811,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2014-10-01,PL,Poland,0.5,0.50,54127
 2015-01-01,PL,Poland,0.6,0.53,74027
 2015-04-01,PL,Poland,0.6,0.55,74426
-2015-07-01,PL,Poland,0.6,0.58,72863
+2015-07-01,PL,Poland,0.6,0.57,72863
 2015-10-01,PL,Poland,0.6,0.60,63634
 2016-01-01,PL,Poland,0.8,0.65,89002
 2016-04-01,PL,Poland,0.8,0.70,93815
@@ -1851,11 +1851,11 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2024-10-01,PL,Poland,0.7,0.85,90485
 2025-01-01,PL,Poland,0.8,0.82,100647
 2025-04-01,PL,Poland,0.8,0.80,95349
-2025-07-01,PL,Poland,0.8,0.77,94316
+2025-07-01,PL,Poland,0.8,0.78,94316
 2025-10-01,PL,Poland,0.7,0.78,85514
-2026-01-01,PL,Poland,0.8,0.77,99853
-2026-04-01,PL,Poland,0.8,0.77,98400
-2026-07-01,PL,Poland,0.8,0.77,94289
+2026-01-01,PL,Poland,0.8,0.78,99853
+2026-04-01,PL,Poland,0.8,0.78,98400
+2026-07-01,PL,Poland,0.8,0.78,94289
 2001-01-01,PT,Portugal,0.6,,
 2001-04-01,PT,Portugal,0.7,,
 2001-07-01,PT,Portugal,0.7,,
@@ -1881,7 +1881,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2006-07-01,PT,Portugal,0.5,0.50,
 2006-10-01,PT,Portugal,0.6,0.53,
 2007-01-01,PT,Portugal,0.6,0.55,
-2007-04-01,PT,Portugal,0.6,0.58,
+2007-04-01,PT,Portugal,0.6,0.57,
 2007-07-01,PT,Portugal,0.6,0.60,
 2007-10-01,PT,Portugal,0.6,0.60,
 2008-01-01,PT,Portugal,0.6,0.60,16621
@@ -1927,14 +1927,14 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2018-01-01,PT,Portugal,0.9,0.88,27400
 2018-04-01,PT,Portugal,0.9,0.88,27698
 2018-07-01,PT,Portugal,1.0,0.90,30031
-2018-10-01,PT,Portugal,0.9,0.92,27639
+2018-10-01,PT,Portugal,0.9,0.93,27639
 2019-01-01,PT,Portugal,1.0,0.95,34149
 2019-04-01,PT,Portugal,1.0,0.97,35124
 2019-07-01,PT,Portugal,1.0,0.97,37306
 2019-10-01,PT,Portugal,0.9,0.97,33266
 2020-01-01,PT,Portugal,0.6,0.88,19856
 2020-04-01,PT,Portugal,0.7,0.80,23797
-2020-07-01,PT,Portugal,0.7,0.73,24607
+2020-07-01,PT,Portugal,0.7,0.72,24607
 2020-10-01,PT,Portugal,0.7,0.67,24132
 2021-01-01,PT,Portugal,0.8,0.72,27746
 2021-04-01,PT,Portugal,1.0,0.80,35462
@@ -1944,12 +1944,12 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2022-04-01,PT,Portugal,1.4,1.23,51382
 2022-07-01,PT,Portugal,1.7,1.35,61626
 2022-10-01,PT,Portugal,1.5,1.48,54933
-2023-01-01,PT,Portugal,1.3,1.47,48103
+2023-01-01,PT,Portugal,1.3,1.48,48103
 2023-04-01,PT,Portugal,1.5,1.50,57375
-2023-07-01,PT,Portugal,1.4,1.42,53263
-2023-10-01,PT,Portugal,1.3,1.37,49348
+2023-07-01,PT,Portugal,1.4,1.43,53263
+2023-10-01,PT,Portugal,1.3,1.38,49348
 2024-01-01,PT,Portugal,1.2,1.35,48252
-2024-04-01,PT,Portugal,1.4,1.33,53087
+2024-04-01,PT,Portugal,1.4,1.32,53087
 2024-07-01,PT,Portugal,1.4,1.32,53284
 2024-10-01,PT,Portugal,1.3,1.32,49084
 2025-01-01,PT,Portugal,1.4,1.38,56948
@@ -1973,11 +1973,11 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2008-04-01,RO,Romania,2.0,2.10,95187
 2008-07-01,RO,Romania,2.1,2.05,96622
 2008-10-01,RO,Romania,1.5,1.95,71245
-2009-01-01,RO,Romania,1.3,1.72,56873
+2009-01-01,RO,Romania,1.3,1.73,56873
 2009-04-01,RO,Romania,0.9,1.45,38963
 2009-07-01,RO,Romania,0.8,1.12,33543
 2009-10-01,RO,Romania,0.5,0.88,20616
-2010-01-01,RO,Romania,0.7,0.73,28183
+2010-01-01,RO,Romania,0.7,0.72,28183
 2010-04-01,RO,Romania,0.6,0.65,23571
 2010-07-01,RO,Romania,0.6,0.60,22726
 2010-10-01,RO,Romania,0.5,0.60,19960
@@ -1987,18 +1987,18 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2011-10-01,RO,Romania,0.5,0.65,21099
 2012-01-01,RO,Romania,0.6,0.62,24637
 2012-04-01,RO,Romania,0.6,0.60,24360
-2012-07-01,RO,Romania,0.6,0.58,26181
+2012-07-01,RO,Romania,0.6,0.57,26181
 2012-10-01,RO,Romania,0.6,0.60,23033
 2013-01-01,RO,Romania,0.7,0.62,27642
 2013-04-01,RO,Romania,0.7,0.65,29841
 2013-07-01,RO,Romania,0.8,0.70,32757
-2013-10-01,RO,Romania,0.7,0.73,31134
+2013-10-01,RO,Romania,0.7,0.72,31134
 2014-01-01,RO,Romania,0.9,0.78,37664
 2014-04-01,RO,Romania,0.9,0.82,35940
 2014-07-01,RO,Romania,0.9,0.85,39521
 2014-10-01,RO,Romania,0.9,0.90,39440
 2015-01-01,RO,Romania,1.0,0.93,44691
-2015-04-01,RO,Romania,1.1,0.97,46926
+2015-04-01,RO,Romania,1.1,0.98,46926
 2015-07-01,RO,Romania,1.2,1.05,51967
 2015-10-01,RO,Romania,1.2,1.12,53780
 2016-01-01,RO,Romania,1.3,1.20,57538
@@ -2007,11 +2007,11 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2016-10-01,RO,Romania,1.3,1.30,60114
 2017-01-01,RO,Romania,1.3,1.30,61536
 2017-04-01,RO,Romania,1.3,1.32,63552
-2017-07-01,RO,Romania,1.2,1.28,58225
+2017-07-01,RO,Romania,1.2,1.27,58225
 2017-10-01,RO,Romania,1.1,1.23,54086
 2018-01-01,RO,Romania,1.2,1.20,57684
 2018-04-01,RO,Romania,1.3,1.20,60822
-2018-07-01,RO,Romania,1.3,1.22,63034
+2018-07-01,RO,Romania,1.3,1.23,63034
 2018-10-01,RO,Romania,1.2,1.25,58266
 2019-01-01,RO,Romania,1.2,1.25,57414
 2019-04-01,RO,Romania,1.1,1.20,54231
@@ -2022,21 +2022,21 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2020-07-01,RO,Romania,0.8,0.85,38822
 2020-10-01,RO,Romania,0.7,0.78,35102
 2021-01-01,RO,Romania,0.8,0.75,37951
-2021-04-01,RO,Romania,0.8,0.77,39042
+2021-04-01,RO,Romania,0.8,0.78,39042
 2021-07-01,RO,Romania,1.0,0.82,46676
 2021-10-01,RO,Romania,0.9,0.88,45116
 2022-01-01,RO,Romania,1.0,0.93,46656
 2022-04-01,RO,Romania,0.9,0.95,45399
-2022-07-01,RO,Romania,0.9,0.92,44832
+2022-07-01,RO,Romania,0.9,0.93,44832
 2022-10-01,RO,Romania,0.8,0.90,41495
 2023-01-01,RO,Romania,0.9,0.88,46547
 2023-04-01,RO,Romania,0.8,0.85,38919
-2023-07-01,RO,Romania,0.8,0.82,39436
+2023-07-01,RO,Romania,0.8,0.83,39436
 2023-10-01,RO,Romania,0.7,0.80,32734
 2024-01-01,RO,Romania,0.7,0.75,34592
-2024-04-01,RO,Romania,0.7,0.73,34015
+2024-04-01,RO,Romania,0.7,0.72,34015
 2024-07-01,RO,Romania,0.8,0.72,39377
-2024-10-01,RO,Romania,0.7,0.73,33834
+2024-10-01,RO,Romania,0.7,0.72,33834
 2025-01-01,RO,Romania,0.6,0.70,31998
 2025-04-01,RO,Romania,0.6,0.68,30752
 2025-07-01,RO,Romania,0.6,0.62,31101
@@ -2052,12 +2052,12 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2005-04-01,SK,Slovakia,0.8,0.70,
 2005-07-01,SK,Slovakia,0.8,0.75,
 2005-10-01,SK,Slovakia,0.7,0.78,
-2006-01-01,SK,Slovakia,0.8,0.77,
+2006-01-01,SK,Slovakia,0.8,0.78,
 2006-04-01,SK,Slovakia,1.0,0.82,
 2006-07-01,SK,Slovakia,1.0,0.88,
-2006-10-01,SK,Slovakia,0.9,0.92,
+2006-10-01,SK,Slovakia,0.9,0.93,
 2007-01-01,SK,Slovakia,1.1,1.00,
-2007-04-01,SK,Slovakia,1.1,1.02,
+2007-04-01,SK,Slovakia,1.1,1.03,
 2007-07-01,SK,Slovakia,1.2,1.07,
 2007-10-01,SK,Slovakia,1.1,1.12,
 2008-01-01,SK,Slovakia,1.5,1.23,28325
@@ -2067,12 +2067,12 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2009-01-01,SK,Slovakia,1.2,1.25,20793
 2009-04-01,SK,Slovakia,1.0,1.18,17631
 2009-07-01,SK,Slovakia,0.9,1.07,16249
-2009-10-01,SK,Slovakia,0.8,0.98,14022
+2009-10-01,SK,Slovakia,0.8,0.97,14022
 2010-01-01,SK,Slovakia,0.8,0.88,13116
 2010-04-01,SK,Slovakia,0.7,0.80,12549
-2010-07-01,SK,Slovakia,0.8,0.77,13821
-2010-10-01,SK,Slovakia,0.8,0.77,13809
-2011-01-01,SK,Slovakia,0.8,0.77,14626
+2010-07-01,SK,Slovakia,0.8,0.78,13821
+2010-10-01,SK,Slovakia,0.8,0.78,13809
+2011-01-01,SK,Slovakia,0.8,0.78,14626
 2011-04-01,SK,Slovakia,0.8,0.80,14305
 2011-07-01,SK,Slovakia,0.8,0.80,14104
 2011-10-01,SK,Slovakia,0.8,0.80,13419
@@ -2081,7 +2081,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2012-07-01,SK,Slovakia,0.8,0.80,13370
 2012-10-01,SK,Slovakia,0.8,0.80,13201
 2013-01-01,SK,Slovakia,0.9,0.83,15287
-2013-04-01,SK,Slovakia,0.8,0.82,15016
+2013-04-01,SK,Slovakia,0.8,0.83,15016
 2013-07-01,SK,Slovakia,0.9,0.85,15477
 2013-10-01,SK,Slovakia,0.8,0.85,14139
 2014-01-01,SK,Slovakia,0.9,0.85,16133
@@ -2103,7 +2103,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2018-01-01,SK,Slovakia,1.2,1.12,24367
 2018-04-01,SK,Slovakia,1.2,1.18,23866
 2018-07-01,SK,Slovakia,1.2,1.20,23632
-2018-10-01,SK,Slovakia,1.3,1.22,26398
+2018-10-01,SK,Slovakia,1.3,1.23,26398
 2019-01-01,SK,Slovakia,1.2,1.23,24258
 2019-04-01,SK,Slovakia,1.1,1.20,21732
 2019-07-01,SK,Slovakia,1.0,1.15,20463
@@ -2112,13 +2112,13 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2020-04-01,SK,Slovakia,0.8,0.93,15581
 2020-07-01,SK,Slovakia,0.8,0.88,15893
 2020-10-01,SK,Slovakia,0.7,0.80,14107
-2021-01-01,SK,Slovakia,0.8,0.77,15546
+2021-01-01,SK,Slovakia,0.8,0.78,15546
 2021-04-01,SK,Slovakia,0.9,0.80,17614
 2021-07-01,SK,Slovakia,0.9,0.82,17931
 2021-10-01,SK,Slovakia,0.9,0.88,18175
 2022-01-01,SK,Slovakia,1.1,0.95,21352
 2022-04-01,SK,Slovakia,1.0,0.98,20168
-2022-07-01,SK,Slovakia,1.1,1.02,21111
+2022-07-01,SK,Slovakia,1.1,1.03,21111
 2022-10-01,SK,Slovakia,1.0,1.05,18830
 2023-01-01,SK,Slovakia,1.1,1.05,20632
 2023-04-01,SK,Slovakia,1.0,1.05,20007
@@ -2134,7 +2134,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2025-10-01,SK,Slovakia,1.0,1.02,18634
 2026-01-01,SK,Slovakia,0.9,0.97,17662
 2026-04-01,SK,Slovakia,0.9,0.95,18297
-2026-07-01,SK,Slovakia,0.9,0.92,17699
+2026-07-01,SK,Slovakia,0.9,0.93,17699
 2008-01-01,SI,Slovenia,1.2,,8766
 2008-04-01,SI,Slovenia,1.1,,8308
 2008-07-01,SI,Slovenia,1.1,,8707
@@ -2155,9 +2155,9 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2012-04-01,SI,Slovenia,0.7,0.82,5174
 2012-07-01,SI,Slovenia,0.9,0.80,6177
 2012-10-01,SI,Slovenia,0.6,0.75,3961
-2013-01-01,SI,Slovenia,0.7,0.73,4836
+2013-01-01,SI,Slovenia,0.7,0.72,4836
 2013-04-01,SI,Slovenia,0.8,0.75,5432
-2013-07-01,SI,Slovenia,1.0,0.77,6811
+2013-07-01,SI,Slovenia,1.0,0.78,6811
 2013-10-01,SI,Slovenia,0.9,0.85,5782
 2014-01-01,SI,Slovenia,1.1,0.95,7629
 2014-04-01,SI,Slovenia,1.3,1.07,8696
@@ -2171,7 +2171,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2016-04-01,SI,Slovenia,1.8,1.55,12548
 2016-07-01,SI,Slovenia,1.7,1.62,12465
 2016-10-01,SI,Slovenia,1.7,1.75,12028
-2017-01-01,SI,Slovenia,2.1,1.83,15362
+2017-01-01,SI,Slovenia,2.1,1.82,15362
 2017-04-01,SI,Slovenia,2.3,1.95,17155
 2017-07-01,SI,Slovenia,2.3,2.10,17211
 2017-10-01,SI,Slovenia,2.0,2.17,15423
@@ -2197,7 +2197,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2022-10-01,SI,Slovenia,2.5,3.02,20603
 2023-01-01,SI,Slovenia,3.0,2.98,25212
 2023-04-01,SI,Slovenia,2.9,2.88,24073
-2023-07-01,SI,Slovenia,2.7,2.78,22669
+2023-07-01,SI,Slovenia,2.7,2.77,22669
 2023-10-01,SI,Slovenia,2.2,2.70,18689
 2024-01-01,SI,Slovenia,2.5,2.58,20944
 2024-04-01,SI,Slovenia,2.5,2.48,20600
@@ -2223,7 +2223,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2003-07-01,ES,Spain,0.7,0.65,80297
 2003-10-01,ES,Spain,0.7,0.65,76001
 2004-01-01,ES,Spain,0.6,0.65,73275
-2004-04-01,ES,Spain,0.7,0.68,86319
+2004-04-01,ES,Spain,0.7,0.67,86319
 2004-07-01,ES,Spain,0.7,0.67,87693
 2004-10-01,ES,Spain,0.7,0.67,81362
 2005-01-01,ES,Spain,0.6,0.67,75701
@@ -2238,7 +2238,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2007-04-01,ES,Spain,0.7,0.80,101524
 2007-07-01,ES,Spain,0.8,0.80,109921
 2007-10-01,ES,Spain,0.7,0.75,99786
-2008-01-01,ES,Spain,0.7,0.73,101929
+2008-01-01,ES,Spain,0.7,0.72,101929
 2008-04-01,ES,Spain,0.6,0.70,77780
 2008-07-01,ES,Spain,0.6,0.65,78545
 2008-10-01,ES,Spain,0.7,0.65,86147
@@ -2259,10 +2259,10 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2012-07-01,ES,Spain,0.7,0.78,92064
 2012-10-01,ES,Spain,0.7,0.75,82161
 2013-01-01,ES,Spain,0.6,0.70,76225
-2013-04-01,ES,Spain,0.7,0.68,91386
+2013-04-01,ES,Spain,0.7,0.67,91386
 2013-07-01,ES,Spain,0.6,0.65,72790
 2013-10-01,ES,Spain,0.4,0.57,53908
-2014-01-01,ES,Spain,0.4,0.52,54965
+2014-01-01,ES,Spain,0.4,0.53,54965
 2014-04-01,ES,Spain,0.4,0.45,55234
 2014-07-01,ES,Spain,0.5,0.43,57660
 2014-10-01,ES,Spain,0.4,0.43,56267
@@ -2276,13 +2276,13 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2016-10-01,ES,Spain,0.5,0.53,67461
 2017-01-01,ES,Spain,0.6,0.55,78357
 2017-04-01,ES,Spain,0.6,0.55,82825
-2017-07-01,ES,Spain,0.6,0.58,82545
+2017-07-01,ES,Spain,0.6,0.57,82545
 2017-10-01,ES,Spain,0.5,0.57,74739
 2018-01-01,ES,Spain,0.7,0.60,101514
 2018-04-01,ES,Spain,0.7,0.62,98494
 2018-07-01,ES,Spain,0.7,0.65,96889
 2018-10-01,ES,Spain,0.6,0.67,91099
-2019-01-01,ES,Spain,0.7,0.68,98744
+2019-01-01,ES,Spain,0.7,0.67,98744
 2019-04-01,ES,Spain,0.7,0.67,107531
 2019-07-01,ES,Spain,0.7,0.67,104182
 2019-10-01,ES,Spain,0.7,0.70,101012
@@ -2324,11 +2324,11 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2011-01-01,SE,Sweden,1.6,1.35,65900
 2011-04-01,SE,Sweden,1.8,1.45,77962
 2011-07-01,SE,Sweden,1.4,1.50,57798
-2011-10-01,SE,Sweden,1.3,1.53,55100
+2011-10-01,SE,Sweden,1.3,1.52,55100
 2012-01-01,SE,Sweden,1.8,1.57,76988
 2012-04-01,SE,Sweden,1.8,1.57,79014
 2012-07-01,SE,Sweden,1.3,1.55,54450
-2012-10-01,SE,Sweden,1.2,1.53,52438
+2012-10-01,SE,Sweden,1.2,1.52,52438
 2013-01-01,SE,Sweden,1.7,1.50,73332
 2013-04-01,SE,Sweden,1.6,1.45,70191
 2013-07-01,SE,Sweden,1.2,1.43,50433
@@ -2340,7 +2340,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2015-01-01,SE,Sweden,2.1,1.65,91714
 2015-04-01,SE,Sweden,2.0,1.70,89886
 2015-07-01,SE,Sweden,1.6,1.77,70750
-2015-10-01,SE,Sweden,1.8,1.87,80701
+2015-10-01,SE,Sweden,1.8,1.88,80701
 2016-01-01,SE,Sweden,2.5,1.98,110974
 2016-04-01,SE,Sweden,2.3,2.05,107067
 2016-07-01,SE,Sweden,1.8,2.10,83071
@@ -2361,7 +2361,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2020-04-01,SE,Sweden,1.8,2.10,85569
 2020-07-01,SE,Sweden,1.4,1.95,66652
 2020-10-01,SE,Sweden,1.6,1.88,74765
-2021-01-01,SE,Sweden,2.3,1.78,112298
+2021-01-01,SE,Sweden,2.3,1.77,112298
 2021-04-01,SE,Sweden,2.6,1.98,131105
 2021-07-01,SE,Sweden,2.2,2.17,109897
 2021-10-01,SE,Sweden,2.5,2.40,126396
@@ -2371,7 +2371,7 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2022-10-01,SE,Sweden,2.6,3.12,133099
 2023-01-01,SE,Sweden,3.7,3.15,191910
 2023-04-01,SE,Sweden,3.2,3.05,170548
-2023-07-01,SE,Sweden,2.2,2.92,114979
+2023-07-01,SE,Sweden,2.2,2.93,114979
 2023-10-01,SE,Sweden,2.1,2.80,108375
 2024-01-01,SE,Sweden,2.9,2.60,150879
 2024-04-01,SE,Sweden,2.4,2.40,131800
@@ -2379,9 +2379,9 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2024-10-01,SE,Sweden,2.0,2.30,107400
 2025-01-01,SE,Sweden,2.1,2.10,112500
 2025-04-01,SE,Sweden,2.1,2.02,113500
-2025-07-01,SE,Sweden,1.7,1.97,93400
+2025-07-01,SE,Sweden,1.7,1.98,93400
 2025-10-01,SE,Sweden,1.8,1.93,97500
-2026-01-01,SE,Sweden,2.1,1.92,107200
+2026-01-01,SE,Sweden,2.1,1.93,107200
 2026-04-01,SE,Sweden,2.2,1.95,122200
 2026-07-01,SE,Sweden,1.8,1.98,100800
 2003-04-01,CH,Switzerland,0.9,,36729
@@ -2391,14 +2391,14 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2004-04-01,CH,Switzerland,0.9,0.82,39672
 2004-07-01,CH,Switzerland,0.7,0.82,31277
 2004-10-01,CH,Switzerland,0.7,0.82,30972
-2005-01-01,CH,Switzerland,0.8,0.77,35382
+2005-01-01,CH,Switzerland,0.8,0.78,35382
 2005-04-01,CH,Switzerland,0.8,0.75,35404
-2005-07-01,CH,Switzerland,0.8,0.77,36153
+2005-07-01,CH,Switzerland,0.8,0.78,36153
 2005-10-01,CH,Switzerland,1.0,0.85,40946
 2006-01-01,CH,Switzerland,1.2,0.95,50668
 2006-04-01,CH,Switzerland,1.2,1.05,52742
 2006-07-01,CH,Switzerland,1.2,1.15,51835
-2006-10-01,CH,Switzerland,1.3,1.22,56996
+2006-10-01,CH,Switzerland,1.3,1.23,56996
 2007-01-01,CH,Switzerland,1.5,1.30,65416
 2007-04-01,CH,Switzerland,1.6,1.40,72413
 2007-07-01,CH,Switzerland,1.6,1.50,72778
@@ -2419,14 +2419,14 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2011-04-01,CH,Switzerland,1.4,1.30,64463
 2011-07-01,CH,Switzerland,1.2,1.30,55910
 2011-10-01,CH,Switzerland,1.1,1.27,51435
-2012-01-01,CH,Switzerland,1.2,1.22,58246
+2012-01-01,CH,Switzerland,1.2,1.23,58246
 2012-04-01,CH,Switzerland,1.2,1.18,55413
 2012-07-01,CH,Switzerland,1.1,1.15,53323
 2012-10-01,CH,Switzerland,1.1,1.15,51427
 2013-01-01,CH,Switzerland,1.2,1.15,57685
 2013-04-01,CH,Switzerland,1.2,1.15,57896
 2013-07-01,CH,Switzerland,1.2,1.18,57211
-2013-10-01,CH,Switzerland,1.1,1.17,55392
+2013-10-01,CH,Switzerland,1.1,1.18,55392
 2014-01-01,CH,Switzerland,1.3,1.20,61844
 2014-04-01,CH,Switzerland,1.2,1.20,59709
 2014-07-01,CH,Switzerland,1.2,1.20,57344
@@ -2448,10 +2448,10 @@ quarter,country_code,country,vacancy_rate,vacancy_rate_4_quarter_average,vacanci
 2018-07-01,CH,Switzerland,1.4,1.38,73958
 2018-10-01,CH,Switzerland,1.5,1.45,75972
 2019-01-01,CH,Switzerland,1.5,1.48,79746
-2019-04-01,CH,Switzerland,1.7,1.53,87003
-2019-07-01,CH,Switzerland,1.6,1.58,81766
+2019-04-01,CH,Switzerland,1.7,1.52,87003
+2019-07-01,CH,Switzerland,1.6,1.57,81766
 2019-10-01,CH,Switzerland,1.6,1.60,82244
-2020-01-01,CH,Switzerland,1.4,1.58,70358
+2020-01-01,CH,Switzerland,1.4,1.57,70358
 2020-04-01,CH,Switzerland,1.2,1.45,60789
 2020-07-01,CH,Switzerland,1.3,1.38,66380
 2020-10-01,CH,Switzerland,1.3,1.30,65789
