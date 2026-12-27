@@ -1,0 +1,34 @@
+---
+title: "Job Vacancies by European Country, Quarterly"
+url: https://datahub.io/core/europe-job-vacancies
+image: chart.png
+alt: Line chart of vacant jobs as a share of all jobs since 2010, average of four quarters. In 2026 the Netherlands stands at 4.0%, Germany at 2.6%, the EU at 2.0% and Czechia at 1.9%, down from 6.2% in 2019. Source, Eurostat.
+utm_campaign: europe_job_vacancies
+factcheck: independent agent, 27 December 2026
+---
+
+# Promotion pack: europe-job-vacancies
+
+Page: https://datahub.io/core/europe-job-vacancies
+
+Hook: Germany has half as many vacancies as at the end of 2022.
+
+One line: Job vacancy rates and numbers in 32 European countries, quarter by quarter.
+
+Post (own channels):
+- Two in every 100 jobs in the EU stand vacant, down from three at the end of 2022. Germany's share has fallen by 40%, the Netherlands still has the highest. By country and quarter: https://datahub.io/core/europe-job-vacancies
+
+Credit: Source: Eurostat.
+
+Never: call the vacancy rate unemployment; rank countries on small gaps, they count differently.
+
+Companion story angle: Where did Germany's labour shortage go?
+
+## bluesky
+
+```
+Two in every 100 jobs in the EU stand vacant, down from three at the end of 2022. Germany's share has fallen by 40%, the Netherlands still has the highest. By country and quarter: {link}
+```
+
+approve:
+posted:

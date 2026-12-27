@@ -1,0 +1,872 @@
+{
+  "name": "europe-job-vacancies",
+  "title": "Job Vacancies by European Country, Quarterly",
+  "description": "Two in every 100 jobs in the EU stand vacant, down from three at the end of 2022. In Germany the share has fallen by 40%, in the Netherlands it is still the highest. Vacancy rates and numbers in 32 European countries, by quarter.",
+  "keywords": [
+    "job vacancies",
+    "vacancy rate",
+    "labour shortage",
+    "labour market Europe",
+    "hiring",
+    "unfilled jobs",
+    "Eurostat job vacancy statistics"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eurostat, Job vacancy statistics by NACE Rev. 2.1 activity, quarterly (jvs_q_r21)",
+      "path": "https://doi.org/10.2908/JVS_Q_R21"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "quarterly",
+    "maxLagDays": 330,
+    "workflow": ".github/workflows/update.yml",
+    "gate": {
+      "resources": {
+        "quarterly": {
+          "key": [
+            "quarter",
+            "country_code"
+          ],
+          "dateField": "quarter",
+          "maxKeyLoss": 0
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "quarterly",
+      "path": "data/quarterly.csv",
+      "title": "Job vacancies by quarter and country",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "quarter",
+          "country_code"
+        ],
+        "fields": [
+          {
+            "name": "quarter",
+            "type": "date",
+            "description": "First day of the quarter."
+          },
+          {
+            "name": "country_code",
+            "type": "string",
+            "description": "Two-letter country code (GR for Greece). EU27 is the European Union, EA21 the euro area with its 21 members."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country or area."
+          },
+          {
+            "name": "vacancy_rate",
+            "type": "number",
+            "description": "Vacant jobs as a percent of all jobs, filled or vacant. All sectors except farming, firms of every size. Not adjusted for season."
+          },
+          {
+            "name": "vacancy_rate_4_quarter_average",
+            "type": "number",
+            "description": "Average of this and the three quarters before."
+          },
+          {
+            "name": "vacancies",
+            "type": "integer",
+            "description": "Number of vacant jobs. Blank for the EU, the euro area and wherever Eurostat has no figure."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "four-lines",
+      "title": "Germany has 40% fewer jobs vacant for its size than at its peak in 2023",
+      "description": "Vacant jobs as a share of all jobs, filled or not, average of four quarters, since late 2010. Farming is left out.",
+      "resources": [
+        "quarterly"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 330,
+        "transform": [
+          {
+            "calculate": "isDate(datum.quarter) ? datum.quarter : toDate(datum.quarter + 'T00:00:00Z')",
+            "as": "d"
+          },
+          {
+            "calculate": "utcFormat(datum.d, '%Y-%m-%d')",
+            "as": "day"
+          },
+          {
+            "filter": "datum.day >= '2010-10-01'"
+          }
+        ],
+        "layer": [
+          {
+            "transform": [
+              {
+                "filter": "datum.country_code == 'EU27'"
+              },
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "day",
+                    "as": "own"
+                  }
+                ]
+              },
+              {
+                "filter": "isValid(datum.vacancy_rate_4_quarter_average) && datum.vacancy_rate_4_quarter_average !== ''"
+              },
+              {
+                "calculate": "toNumber(datum.vacancy_rate_4_quarter_average)*(1)",
+                "as": "v"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2,
+              "color": "#b0b6c0"
+            },
+            "encoding": {
+              "x": {
+                "field": "d",
+                "type": "temporal",
+                "axis": {
+                  "title": "",
+                  "format": "%Y",
+                  "tickCount": 6,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "% of jobs vacant",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "zero": true,
+                  "domain": [
+                    0,
+                    6.5
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "d",
+                  "type": "temporal",
+                  "title": "Quarter starting",
+                  "format": "%B %Y"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "EU, % of jobs vacant",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.country_code == 'EU27'"
+              },
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "day",
+                    "as": "own"
+                  }
+                ]
+              },
+              {
+                "filter": "datum.day == datum.own"
+              },
+              {
+                "calculate": "toNumber(datum.vacancy_rate_4_quarter_average)*(1)",
+                "as": "v"
+              },
+              {
+                "calculate": "'EU ' + format(datum.v,'.1f')",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#6b7280",
+              "align": "left",
+              "dx": 5,
+              "dy": 8
+            },
+            "encoding": {
+              "x": {
+                "field": "d",
+                "type": "temporal",
+                "axis": {
+                  "title": "",
+                  "format": "%Y",
+                  "tickCount": 6,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "% of jobs vacant",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "zero": true,
+                  "domain": [
+                    0,
+                    6.5
+                  ]
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.country_code == 'NL'"
+              },
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "day",
+                    "as": "own"
+                  }
+                ]
+              },
+              {
+                "filter": "isValid(datum.vacancy_rate_4_quarter_average) && datum.vacancy_rate_4_quarter_average !== ''"
+              },
+              {
+                "calculate": "toNumber(datum.vacancy_rate_4_quarter_average)*(1)",
+                "as": "v"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2,
+              "color": "#7d8490"
+            },
+            "encoding": {
+              "x": {
+                "field": "d",
+                "type": "temporal",
+                "axis": {
+                  "title": "",
+                  "format": "%Y",
+                  "tickCount": 6,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "% of jobs vacant",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "zero": true,
+                  "domain": [
+                    0,
+                    6.5
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "d",
+                  "type": "temporal",
+                  "title": "Quarter starting",
+                  "format": "%B %Y"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Netherlands, % of jobs vacant",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.country_code == 'NL'"
+              },
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "day",
+                    "as": "own"
+                  }
+                ]
+              },
+              {
+                "filter": "datum.day == datum.own"
+              },
+              {
+                "calculate": "toNumber(datum.vacancy_rate_4_quarter_average)*(1)",
+                "as": "v"
+              },
+              {
+                "calculate": "'Netherlands ' + format(datum.v,'.1f')",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#6b7280",
+              "align": "left",
+              "dx": 5,
+              "dy": 0
+            },
+            "encoding": {
+              "x": {
+                "field": "d",
+                "type": "temporal",
+                "axis": {
+                  "title": "",
+                  "format": "%Y",
+                  "tickCount": 6,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "% of jobs vacant",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "zero": true,
+                  "domain": [
+                    0,
+                    6.5
+                  ]
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.country_code == 'CZ'"
+              },
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "day",
+                    "as": "own"
+                  }
+                ]
+              },
+              {
+                "filter": "isValid(datum.vacancy_rate_4_quarter_average) && datum.vacancy_rate_4_quarter_average !== ''"
+              },
+              {
+                "calculate": "toNumber(datum.vacancy_rate_4_quarter_average)*(1)",
+                "as": "v"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2,
+              "color": "#5b6270"
+            },
+            "encoding": {
+              "x": {
+                "field": "d",
+                "type": "temporal",
+                "axis": {
+                  "title": "",
+                  "format": "%Y",
+                  "tickCount": 6,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "% of jobs vacant",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "zero": true,
+                  "domain": [
+                    0,
+                    6.5
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "d",
+                  "type": "temporal",
+                  "title": "Quarter starting",
+                  "format": "%B %Y"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Czechia, % of jobs vacant",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.country_code == 'CZ'"
+              },
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "day",
+                    "as": "own"
+                  }
+                ]
+              },
+              {
+                "filter": "datum.day == datum.own"
+              },
+              {
+                "calculate": "toNumber(datum.vacancy_rate_4_quarter_average)*(1)",
+                "as": "v"
+              },
+              {
+                "calculate": "'Czechia ' + format(datum.v,'.1f')",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#6b7280",
+              "align": "left",
+              "dx": 5,
+              "dy": 24
+            },
+            "encoding": {
+              "x": {
+                "field": "d",
+                "type": "temporal",
+                "axis": {
+                  "title": "",
+                  "format": "%Y",
+                  "tickCount": 6,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "% of jobs vacant",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "zero": true,
+                  "domain": [
+                    0,
+                    6.5
+                  ]
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.country_code == 'DE'"
+              },
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "day",
+                    "as": "own"
+                  }
+                ]
+              },
+              {
+                "filter": "isValid(datum.vacancy_rate_4_quarter_average) && datum.vacancy_rate_4_quarter_average !== ''"
+              },
+              {
+                "calculate": "toNumber(datum.vacancy_rate_4_quarter_average)*(1)",
+                "as": "v"
+              }
+            ],
+            "mark": {
+              "type": "line",
+              "strokeWidth": 2.6,
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "d",
+                "type": "temporal",
+                "axis": {
+                  "title": "",
+                  "format": "%Y",
+                  "tickCount": 6,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "% of jobs vacant",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "zero": true,
+                  "domain": [
+                    0,
+                    6.5
+                  ]
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "d",
+                  "type": "temporal",
+                  "title": "Quarter starting",
+                  "format": "%B %Y"
+                },
+                {
+                  "field": "v",
+                  "type": "quantitative",
+                  "title": "Germany, % of jobs vacant",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.country_code == 'DE'"
+              },
+              {
+                "joinaggregate": [
+                  {
+                    "op": "max",
+                    "field": "day",
+                    "as": "own"
+                  }
+                ]
+              },
+              {
+                "filter": "datum.day == datum.own"
+              },
+              {
+                "calculate": "toNumber(datum.vacancy_rate_4_quarter_average)*(1)",
+                "as": "v"
+              },
+              {
+                "calculate": "'Germany ' + format(datum.v,'.1f')",
+                "as": "lab"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "fontSize": 13,
+              "fontWeight": 600,
+              "color": "#111827",
+              "align": "left",
+              "dx": 5,
+              "dy": -4
+            },
+            "encoding": {
+              "x": {
+                "field": "d",
+                "type": "temporal",
+                "axis": {
+                  "title": "",
+                  "format": "%Y",
+                  "tickCount": 6,
+                  "grid": false
+                }
+              },
+              "y": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": {
+                  "title": "% of jobs vacant",
+                  "tickCount": 5,
+                  "format": "d"
+                },
+                "scale": {
+                  "zero": true,
+                  "domain": [
+                    0,
+                    6.5
+                  ]
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "by-country",
+      "title": "The Netherlands has the most vacant jobs for its size, Romania the fewest",
+      "description": "Vacant jobs as a share of all jobs, filled or not, year to September 2026. Left out because they have no figures for the whole year: Belgium, Denmark, Iceland and Portugal.",
+      "resources": [
+        "quarterly"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 640,
+        "transform": [
+          {
+            "calculate": "isDate(datum.quarter) ? utcFormat(datum.quarter,'%Y-%m-%d') : toString(datum.quarter)",
+            "as": "day"
+          },
+          {
+            "filter": "datum.day == '2026-07-01' && indexof([\"EA21\", \"BE\", \"DK\", \"IS\", \"PT\"], datum.country_code) < 0"
+          },
+          {
+            "calculate": "toNumber(datum.vacancy_rate_4_quarter_average)",
+            "as": "ch"
+          },
+          {
+            "calculate": "replace(format(abs(datum.ch),'.1f'),'-','−') + '%'",
+            "as": "lab"
+          },
+          {
+            "calculate": "max(datum.ch,0)",
+            "as": "pos"
+          }
+        ],
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "height": {
+                "band": 0.72
+              }
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": [
+                  "Netherlands",
+                  "Malta",
+                  "Austria",
+                  "Norway",
+                  "Cyprus",
+                  "Germany",
+                  "France",
+                  "Slovenia",
+                  "Lithuania",
+                  "Latvia",
+                  "North Macedonia",
+                  "Hungary",
+                  "European Union",
+                  "Sweden",
+                  "Czechia",
+                  "Switzerland",
+                  "Greece",
+                  "Italy",
+                  "Estonia",
+                  "Croatia",
+                  "Luxembourg",
+                  "Finland",
+                  "Ireland",
+                  "Turkey",
+                  "Slovakia",
+                  "Spain",
+                  "Bulgaria",
+                  "Poland",
+                  "Romania"
+                ],
+                "axis": {
+                  "title": "",
+                  "labelFontSize": 12,
+                  "labelLimit": 150,
+                  "ticks": false,
+                  "domain": false,
+                  "labelOverlap": false
+                }
+              },
+              "x": {
+                "field": "ch",
+                "type": "quantitative",
+                "axis": {
+                  "title": "% of jobs vacant",
+                  "tickCount": 4,
+                  "grid": true
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    4.8
+                  ]
+                }
+              },
+              "color": {
+                "condition": {
+                  "test": "indexof([\"European Union\", \"Germany\"], datum.country) >= 0",
+                  "value": "#111827"
+                },
+                "value": "#b6bcc6"
+              },
+              "tooltip": [
+                {
+                  "field": "country",
+                  "type": "nominal",
+                  "title": "Country"
+                },
+                {
+                  "field": "lab",
+                  "type": "nominal",
+                  "title": "% of jobs vacant"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "fontSize": 12,
+              "fontWeight": 600,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "country",
+                "type": "nominal",
+                "sort": [
+                  "Netherlands",
+                  "Malta",
+                  "Austria",
+                  "Norway",
+                  "Cyprus",
+                  "Germany",
+                  "France",
+                  "Slovenia",
+                  "Lithuania",
+                  "Latvia",
+                  "North Macedonia",
+                  "Hungary",
+                  "European Union",
+                  "Sweden",
+                  "Czechia",
+                  "Switzerland",
+                  "Greece",
+                  "Italy",
+                  "Estonia",
+                  "Croatia",
+                  "Luxembourg",
+                  "Finland",
+                  "Ireland",
+                  "Turkey",
+                  "Slovakia",
+                  "Spain",
+                  "Bulgaria",
+                  "Poland",
+                  "Romania"
+                ],
+                "axis": {
+                  "title": "",
+                  "labelFontSize": 12,
+                  "labelLimit": 150,
+                  "ticks": false,
+                  "domain": false,
+                  "labelOverlap": false
+                }
+              },
+              "x": {
+                "field": "pos",
+                "type": "quantitative",
+                "axis": {
+                  "title": "% of jobs vacant",
+                  "tickCount": 4,
+                  "grid": true
+                },
+                "scale": {
+                  "domain": [
+                    0,
+                    4.8
+                  ]
+                }
+              },
+              "text": {
+                "field": "lab",
+                "type": "nominal"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
